@@ -1,0 +1,22 @@
+# Pflanzen lernen
+
+Lernkarten mit Fotos von 30 Pflanzen aus Deutschland. Bilder durchklicken, Karte umdrehen, dann nach rechts (gewusst) oder links (nicht gewusst) wischen.
+
+## Starten
+
+`index.html` im Browser öffnen. Es gibt nichts zu installieren. Für die Bilder ist eine Internetverbindung nötig. Der Lernstand bleibt im jeweiligen Browser gespeichert.
+
+Als eine einzige Datei zum Weitergeben: `node werkzeuge/einzeldatei.js pflanzen-lernen.html`
+
+## Aufbau
+
+- `daten/pflanzen.js`: Steckbriefe mit Link zu Wikipedia
+- `daten/bilder.js`: Bildadressen, Urheber, Lizenz und Bildquelle, keine Bilddateien
+- `logik.js`: Reihenfolge und Bewertung der Karten
+- `app.js`, `style.css`: Oberfläche
+
+Pflanze ergänzen: Eintrag in `daten/pflanzen.js` anlegen und unter derselben `id` mindestens drei Bilder in `daten/bilder.js` eintragen. Danach prüfen mit `node --test tests/logik.test.js`.
+
+## Bilder
+
+Alle Fotos werden direkt von Wikimedia Commons geladen und stehen unter CC0, CC BY oder CC BY-SA. Urheber und Lizenz stehen unter jedem Bild.

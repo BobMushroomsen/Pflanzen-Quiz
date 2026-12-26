@@ -82,7 +82,7 @@ window.PFLANZEN = [
     "bluete": "April bis Mai",
     "merkmale": "Fingerförmig geteilte Blätter aus fünf bis sieben Blättchen. Aufrechte Blütenkerzen. Stachelige Kapseln mit braunen Samen.",
     "verwendung": "Park- und Biergartenbaum, Samenextrakt in Venenmitteln",
-    "warnung": "Rohe Samen sind für Menschen giftig.",
+    "warnung": "Rohe Samen sind für Menschen leicht giftig.",
     "quelle": "https://de.wikipedia.org/wiki/Gewöhnliche_Rosskastanie"
   },
   {
@@ -94,7 +94,7 @@ window.PFLANZEN = [
     "familieLat": "Pinaceae",
     "ordnungDe": "Kiefernartige",
     "ordnungLat": "Pinales",
-    "bluete": "Mai bis Juni",
+    "bluete": "April bis Mai",
     "merkmale": "Blaugrüne Nadeln zu zweit. Orangerote, dünne Rinde im oberen Stammbereich. Kleine, kegelförmige Zapfen.",
     "verwendung": "Bau- und Möbelholz, früher Harzgewinnung",
     "quelle": "https://de.wikipedia.org/wiki/Waldkiefer"
@@ -108,7 +108,7 @@ window.PFLANZEN = [
     "familieLat": "Oleaceae",
     "ordnungDe": "Lippenblütlerartige",
     "ordnungLat": "Lamiales",
-    "bluete": "April bis Mai",
+    "bluete": "März bis April",
     "merkmale": "Auffällig schwarze Knospen. Gefiederte Blätter. Schmale, einflügelige Früchte in Büscheln.",
     "verwendung": "Zähes Holz für Werkzeugstiele und Sportgeräte",
     "quelle": "https://de.wikipedia.org/wiki/Gemeine_Esche"
@@ -125,7 +125,7 @@ window.PFLANZEN = [
     "bluete": "Mai bis Juli",
     "merkmale": "Gefiederte Blätter. Flache, cremeweiße Blütenschirme. Schwarze Beeren an roten Stielen. Zweige mit weißem Mark.",
     "verwendung": "Blüten für Sirup und Tee, gekochte Beeren für Saft",
-    "warnung": "Rohe Beeren, Blätter und Rinde sind giftig und lösen Übelkeit aus.",
+    "warnung": "Rohe Beeren meiden, sie können Übelkeit auslösen.",
     "quelle": "https://de.wikipedia.org/wiki/Schwarzer_Holunder"
   },
   {
@@ -137,7 +137,7 @@ window.PFLANZEN = [
     "familieLat": "Betulaceae",
     "ordnungDe": "Buchenartige",
     "ordnungLat": "Fagales",
-    "bluete": "Februar bis April",
+    "bluete": "Februar bis März",
     "merkmale": "Lange, gelbe Kätzchen lange vor den Blättern. Rundliche, weich behaarte Blätter. Nüsse in gefranster Hülle.",
     "verwendung": "Essbare Nüsse, Ruten zum Flechten",
     "quelle": "https://de.wikipedia.org/wiki/Gemeine_Hasel"
@@ -158,7 +158,7 @@ window.PFLANZEN = [
   },
   {
     "id": "rosa-canina",
-    "de": "Hunds-Rose",
+    "de": "Hundsrose",
     "lat": "Rosa canina",
     "kategorie": "strauch",
     "familieDe": "Rosengewächse",
@@ -168,7 +168,7 @@ window.PFLANZEN = [
     "bluete": "Juni",
     "merkmale": "Blassrosa Blüten mit fünf Blütenblättern. Hakenförmige Stacheln. Rote Hagebutten.",
     "verwendung": "Hagebutten für Tee und Mus, Heckenpflanze",
-    "quelle": "https://de.wikipedia.org/wiki/Hunds-Rose"
+    "quelle": "https://de.wikipedia.org/wiki/Hundsrose"
   },
   {
     "id": "crataegus-monogyna",
@@ -186,7 +186,7 @@ window.PFLANZEN = [
   },
   {
     "id": "cornus-sanguinea",
-    "de": "Blutroter Hartriegel",
+    "de": "Roter Hartriegel",
     "lat": "Cornus sanguinea",
     "kategorie": "strauch",
     "familieDe": "Hartriegelgewächse",
@@ -196,8 +196,8 @@ window.PFLANZEN = [
     "bluete": "Mai bis Juni",
     "merkmale": "Zweige auf der Sonnenseite rot. Blätter mit bogenförmigen Adern. Weiße Blütenschirme, schwarzblaue Früchte.",
     "verwendung": "Heckenpflanze, hartes Holz für Drechselarbeiten",
-    "warnung": "Früchte sind roh nicht genießbar.",
-    "quelle": "https://de.wikipedia.org/wiki/Blutroter_Hartriegel"
+    "warnung": "Früchte sind roh ungenießbar, aber nicht giftig.",
+    "quelle": "https://de.wikipedia.org/wiki/Roter_Hartriegel"
   },
   {
     "id": "papaver-rhoeas",
@@ -237,14 +237,14 @@ window.PFLANZEN = [
     "familieLat": "Asteraceae",
     "ordnungDe": "Asternartige",
     "ordnungLat": "Asterales",
-    "bluete": "Mai bis August",
+    "bluete": "Mai bis Juli, gelegentlich bis September",
     "merkmale": "Hohler, kegelförmiger Blütenboden. Weiße Zungenblüten, oft zurückgeschlagen. Feine Blätter. Typischer Duft.",
     "verwendung": "Tee, Inhalation und Umschläge",
     "quelle": "https://de.wikipedia.org/wiki/Echte_Kamille"
   },
   {
     "id": "stellaria-media",
-    "de": "Vogelmiere",
+    "de": "Gewöhnliche Vogelmiere",
     "lat": "Stellaria media",
     "kategorie": "einjaehrig",
     "familieDe": "Nelkengewächse",
@@ -254,7 +254,7 @@ window.PFLANZEN = [
     "bluete": "Fast das ganze Jahr",
     "merkmale": "Fünf tief geteilte, weiße Blütenblätter, die wie zehn aussehen. Stängel mit nur einer Haarreihe.",
     "verwendung": "Wildsalat, Futter für Geflügel",
-    "quelle": "https://de.wikipedia.org/wiki/Vogelmiere"
+    "quelle": "https://de.wikipedia.org/wiki/Gewöhnliche_Vogelmiere"
   },
   {
     "id": "sinapis-arvensis",
@@ -279,7 +279,7 @@ window.PFLANZEN = [
     "familieLat": "Rubiaceae",
     "ordnungDe": "Enzianartige",
     "ordnungLat": "Gentianales",
-    "bluete": "Mai bis Oktober",
+    "bluete": "Mai bis September",
     "merkmale": "Blätter in Quirlen zu sechs bis neun. Die ganze Pflanze haftet durch kleine Hakenborsten. Winzige weiße Blüten.",
     "verwendung": "Junge Triebe als Wildgemüse",
     "quelle": "https://de.wikipedia.org/wiki/Kletten-Labkraut"
@@ -293,7 +293,7 @@ window.PFLANZEN = [
     "familieLat": "Asteraceae",
     "ordnungDe": "Asternartige",
     "ordnungLat": "Asterales",
-    "bluete": "April bis Juni",
+    "bluete": "April bis Mai",
     "merkmale": "Gelbe Blütenköpfe auf hohlen Stielen mit Milchsaft. Grob gezähnte Blattrosette. Pusteblume.",
     "verwendung": "Junge Blätter als Salat, Wurzel als Kaffee-Ersatz",
     "quelle": "https://de.wikipedia.org/wiki/Gewöhnlicher_Löwenzahn"
@@ -324,7 +324,7 @@ window.PFLANZEN = [
     "bluete": "März bis Mai",
     "merkmale": "Weiße, sternförmige Blüte einzeln über drei geteilten Blättern. Bildet Teppiche im Laubwald.",
     "verwendung": "Zierpflanze für schattige Gärten",
-    "warnung": "Alle Teile sind giftig.",
+    "warnung": "Alle Teile sind schwach giftig.",
     "quelle": "https://de.wikipedia.org/wiki/Buschwindröschen"
   },
   {
@@ -369,7 +369,7 @@ window.PFLANZEN = [
     "bluete": "März bis Mai",
     "merkmale": "Glänzende, herzförmige Blätter. Sternförmige, glänzend gelbe Blüten. Kleine Brutknöllchen.",
     "verwendung": "Früher vor der Blüte gegen Vitamin-C-Mangel gegessen",
-    "warnung": "Ab der Blüte giftig.",
+    "warnung": "Alle Teile sind giftig, besonders Wurzel und Brutknöllchen.",
     "quelle": "https://de.wikipedia.org/wiki/Scharbockskraut"
   },
   {
@@ -410,7 +410,7 @@ window.PFLANZEN = [
     "familieLat": "Urticaceae",
     "ordnungDe": "Rosenartige",
     "ordnungLat": "Rosales",
-    "bluete": "Juni bis Oktober",
+    "bluete": "Juli bis Oktober",
     "merkmale": "Gegenständige, grob gesägte Blätter mit Brennhaaren. Hängende, grünliche Blütenrispen.",
     "verwendung": "Tee, Spinat, Pflanzenjauche, früher Nesselstoff",
     "warnung": "Brennhaare reizen die Haut.",

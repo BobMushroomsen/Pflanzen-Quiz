@@ -95,9 +95,18 @@
       const b = bilder[i];
       const teil = TEILE[b.teil];
       const img = el('img', {
-        src: b.url, draggable: 'false', referrerpolicy: 'no-referrer',
+        src: b.url, draggable: 'false',
         alt: verdeckt ? `Bild ${i + 1}: ${teil}` : `${p.de}: ${teil}`,
-        onerror: () => { bilder = bilder.filter((x) => x !== b); zeichnen(); },
+        // Einmal neu versuchen, dann das Bild überspringen.
+        onerror: () => {
+          if (!img.dataset.versuch) {
+            img.dataset.versuch = '1';
+            setTimeout(() => { img.src = b.url; }, 1500);
+            return;
+          }
+          bilder = bilder.filter((x) => x !== b);
+          if (img.isConnected) zeichnen();
+        },
       });
       const pfeil = (richtung, zeichen, text) => el('button', {
         class: `pfeil ${richtung < 0 ? 'zurueck' : 'vor'}`, type: 'button', 'aria-label': text,
