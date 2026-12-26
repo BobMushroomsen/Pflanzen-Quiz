@@ -1,6 +1,7 @@
 // Speichert die App und jedes einmal angesehene Bild auf dem Gerät.
-const APP = 'pflanzen-app-v2';
+const APP = 'pflanzen-app-v3';
 const FOTOS = 'pflanzen-fotos';
+const BILDQUELLE = /(^|\.)wikimedia\.org$|^inaturalist-open-data\.s3\.amazonaws\.com$/;
 const DATEIEN = ['./', 'index.html', 'style.css', 'logik.js', 'app.js', 'daten/pflanzen.js', 'daten/bilder.js', 'manifest.webmanifest', 'symbol-192.png', 'symbol-512.png'];
 
 self.addEventListener('install', (e) => {
@@ -40,6 +41,6 @@ async function app(anfrage) {
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET') return;
   const { hostname, origin } = new URL(e.request.url);
-  if (hostname.endsWith('.wikimedia.org') && e.request.destination === 'image') e.respondWith(foto(e.request));
+  if (BILDQUELLE.test(hostname) && e.request.destination === 'image') e.respondWith(foto(e.request));
   else if (origin === self.location.origin) e.respondWith(app(e.request));
 });
