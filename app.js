@@ -4,11 +4,18 @@
   const BILDER = window.BILDER;
   const NACH_ID = new Map(PFLANZEN.map((p) => [p.id, p]));
   const KATEGORIEN = [
-    ['baum', 'Bäume'],
+    ['laubbaum', 'Laubbäume'],
+    ['nadelbaum', 'Nadelbäume'],
     ['strauch', 'Sträucher'],
+    ['kletter', 'Kletterpflanzen'],
     ['einjaehrig', 'Einjährige Blumen und Kräuter'],
+    ['zweijaehrig', 'Zweijährige Blumen und Kräuter'],
     ['mehrjaehrig', 'Mehrjährige Blumen und Kräuter'],
+    ['gras', 'Gräser und Getreide'],
+    ['farn', 'Farne und Schachtelhalme'],
+    ['garten', 'Blumen (Garten und Balkon)'],
   ];
+  const GRADE = [[1, 'leicht'], [2, 'mittel'], [3, 'schwer']];
   const TEILE = { ganz: 'Ganze Pflanze', blatt: 'Blatt', bluete: 'Blüte', frucht: 'Frucht', rinde: 'Rinde', winter: 'Winter' };
   const RUNDE = 10;
   const inhalt = document.getElementById('inhalt');
@@ -21,7 +28,8 @@
   }
 
   let stand = laden('pflanzen.stand', {});
-  let auswahl = laden('pflanzen.auswahl', KATEGORIEN.map(([k]) => k));
+  let auswahl = laden('pflanzen.kategorien', KATEGORIEN.map(([k]) => k));
+  let grade = laden('pflanzen.grade', [1]);
   let runde = null;
   let tasten = null;
 
@@ -42,36 +50,60 @@
     inhalt.focus({ preventScroll: true });
   }
   const extern = (href, text) => el('a', { href, target: '_blank', rel: 'noopener' }, text);
-  const gewaehlt = () => PFLANZEN.filter((p) => auswahl.includes(p.kategorie));
+  const gewaehlt = () => PFLANZEN.filter((p) => auswahl.includes(p.kategorie) && grade.includes(p.stufe));
 
   // ---------- Start ----------
   function start() {
     const knopf = el('button', { class: 'haupt', type: 'button', onclick: () => neu(gewaehlt()) });
+    const anzahl = el('p', { class: 'hinweis', 'aria-live': 'polite' });
+    const alle = el('button', {
+      class: 'textknopf', type: 'button',
+      onclick: () => {
+        auswahl = auswahl.length === KATEGORIEN.length ? [] : KATEGORIEN.map(([k]) => k);
+        auffrischen();
+      },
+    });
+    const schalter = (wert, liste, setzen) => el('input', {
+      type: 'checkbox',
+      onchange: (e) => {
+        setzen(e.target.checked ? [...liste(), wert] : liste().filter((x) => x !== wert));
+        auffrischen();
+      },
+    });
+    const gradFelder = GRADE.map(([g, name]) => {
+      const box = schalter(g, () => grade, (x) => { grade = x; });
+      return { g, box, feld: el('label', { class: 'grad' }, box, el('strong', {}, String(g)), el('span', {}, name)) };
+    });
+    const katFelder = KATEGORIEN.map(([k, name]) => {
+      const box = schalter(k, () => auswahl, (x) => { auswahl = x; });
+      const zahl = el('span', { class: 'zahl' });
+      return { k, box, zahl, feld: el('label', { class: 'kategorie' }, box, el('span', { class: 'name' }, name), zahl) };
+    });
+    // Zahlen je Kategorie beziehen sich immer auf die gewählten Schwierigkeitsgrade.
     const auffrischen = () => {
+      sichern('pflanzen.kategorien', auswahl);
+      sichern('pflanzen.grade', grade);
+      for (const f of gradFelder) f.box.checked = grade.includes(f.g);
+      for (const f of katFelder) {
+        const p = PFLANZEN.filter((x) => x.kategorie === f.k && grade.includes(x.stufe));
+        const sicher = p.filter((x) => stand[x.id] === MAX_STUFE).length;
+        f.box.checked = auswahl.includes(f.k);
+        f.zahl.textContent = p.length ? `${sicher} von ${p.length} sicher` : 'keine Pflanzen';
+      }
+      alle.textContent = auswahl.length === KATEGORIEN.length ? 'Alle abwählen' : 'Alle auswählen';
       const n = gewaehlt().length;
       knopf.disabled = n === 0;
-      knopf.textContent = n === 0 ? 'Wähle eine Kategorie' : `${Math.min(RUNDE, n)} Karten lernen`;
+      knopf.textContent = n ? (n === 1 ? '1 Karte lernen' : `${Math.min(RUNDE, n)} Karten lernen`)
+        : !grade.length ? 'Wähle einen Schwierigkeitsgrad'
+          : !auswahl.length ? 'Wähle eine Kategorie' : 'Keine Pflanzen in dieser Auswahl';
+      anzahl.textContent = `${n} ${n === 1 ? 'Pflanze' : 'Pflanzen'} in deiner Auswahl. Sicher heißt: in ${MAX_STUFE} Runden hintereinander gewusst.`;
     };
-    const felder = KATEGORIEN.map(([k, name]) => {
-      const alle = PFLANZEN.filter((p) => p.kategorie === k);
-      const sicher = alle.filter((p) => stand[p.id] === MAX_STUFE).length;
-      const box = el('input', {
-        type: 'checkbox', checked: auswahl.includes(k),
-        onchange: (e) => {
-          auswahl = e.target.checked ? [...auswahl, k] : auswahl.filter((x) => x !== k);
-          sichern('pflanzen.auswahl', auswahl);
-          auffrischen();
-        },
-      });
-      return el('label', { class: 'kategorie' }, box, el('span', { class: 'name' }, name),
-        el('span', { class: 'zahl' }, `${sicher} von ${alle.length} sicher`));
-    });
     auffrischen();
     zeigen(el('section', { class: 'start' },
       el('h1', {}, 'Was möchtest du lernen?'),
-      el('fieldset', {}, el('legend', {}, 'Kategorien'), ...felder),
-      knopf,
-      el('p', { class: 'hinweis' }, `Eine Pflanze gilt als sicher, wenn du sie in ${MAX_STUFE} Runden hintereinander gewusst hast.`)));
+      el('fieldset', {}, el('legend', {}, 'Schwierigkeitsgrad'), el('div', { class: 'grade' }, ...gradFelder.map((f) => f.feld))),
+      el('fieldset', {}, el('legend', {}, 'Kategorien'), alle, ...katFelder.map((f) => f.feld)),
+      el('div', { class: 'startleiste' }, knopf, anzahl)));
   }
 
   // ---------- Bilder ----------
@@ -130,16 +162,23 @@
   function steckbrief(p) {
     const zeile = (name, ...wert) => el('div', {}, el('dt', {}, name), el('dd', {}, ...wert));
     const lat = (t) => el('i', { lang: 'la' }, t);
+    const warnung = p.warnung ?? { ja: 'Giftig.', schwach: 'Schwach giftig.' }[p.giftig];
     return el('div', { class: 'steckbrief' },
       el('h2', {}, p.de),
       el('p', { class: 'latein', lang: 'la' }, p.lat),
+      p.auch ? el('p', { class: 'auch' }, `Auch: ${p.auch}`) : null,
       el('dl', {},
         zeile('Familie', `${p.familieDe} (`, lat(p.familieLat), ')'),
         zeile('Ordnung', `${p.ordnungDe} (`, lat(p.ordnungLat), ')'),
+        zeile('Lebensraum', p.lebensraum),
         zeile('Blütezeit', p.bluete),
-        zeile('Merkmale', p.merkmale),
-        zeile('Verwendung', p.verwendung)),
-      p.warnung ? el('p', { class: 'warnung' }, el('strong', {}, 'Achtung: '), p.warnung) : null,
+        p.merkmale ? zeile('Merkmale', p.merkmale) : null,
+        zeile('Verwendung', p.verwendung),
+        p.essbar ? zeile('Essbar', p.essbar) : null,
+        p.verwechslung ? zeile('Ähnlich', p.verwechslung) : null,
+        zeile('Schwierigkeit', `${p.stufe} (${GRADE[p.stufe - 1][1]})`)),
+      warnung ? el('p', { class: 'warnung' }, el('strong', {}, 'Achtung: '), warnung) : null,
+      p.essbar ? el('p', { class: 'hinweis' }, 'Angaben zur Essbarkeit sind nicht geprüft. Nicht zum Sammeln verwenden.') : null,
       el('p', { class: 'quelle' }, extern(p.quelle, 'Mehr auf Wikipedia')));
   }
 
@@ -248,10 +287,10 @@
   }
   function uebersicht() {
     zeigen(el('section', { class: 'uebersicht' }, el('h1', {}, 'Alle Pflanzen'),
-      ...KATEGORIEN.flatMap(([k, name]) => [
-        el('h2', {}, name),
-        liste(PFLANZEN.filter((p) => p.kategorie === k).sort((a, b) => a.de.localeCompare(b.de, 'de'))),
-      ])));
+      ...KATEGORIEN.map(([k, name]) => {
+        const p = PFLANZEN.filter((x) => x.kategorie === k).sort((x, y) => x.de.localeCompare(y.de, 'de'));
+        return el('details', { class: 'gruppe' }, el('summary', {}, `${name} (${p.length})`), liste(p));
+      })));
   }
   function einzeln(p) {
     zeigen(el('section', { class: 'lernen' },

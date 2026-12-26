@@ -21,7 +21,7 @@ header button:focus-visible { outline-color: #fff; }
 a { color: var(--akzent); }
 fieldset { border: 0; margin: 0 0 1.25rem; padding: 0; }
 legend { color: var(--leise); padding: 0; margin-bottom: .5rem; }
-.kategorie { display: grid; grid-template-columns: auto 1fr; column-gap: .75rem; align-items: center; background: var(--blatt); border: 1px solid var(--linie); border-radius: .5rem; padding: .75rem 1rem; margin-bottom: .5rem; cursor: pointer; }
+.kategorie { display: grid; grid-template-columns: auto 1fr; column-gap: .75rem; align-items: center; background: var(--blatt); border: 1px solid var(--linie); border-radius: .5rem; padding: .55rem 1rem; margin-bottom: .4rem; cursor: pointer; }
 .kategorie:has(:checked) { border-color: var(--akzent); }
 .kategorie input { width: 1.25rem; height: 1.25rem; accent-color: var(--akzent); grid-row: span 2; margin: 0; }
 .kategorie .name { font-weight: 600; }
@@ -30,6 +30,18 @@ legend { color: var(--leise); padding: 0; margin-bottom: .5rem; }
 .haupt, .ja { background: var(--akzent); color: var(--auf-akzent); }
 .haupt:disabled { opacity: .5; cursor: default; }
 .start .haupt { width: 100%; }
+.startleiste { position: sticky; bottom: 0; background: var(--grund); padding: .75rem 0 max(.5rem, env(safe-area-inset-bottom)); }
+.startleiste .hinweis { margin: .5rem 0 0; }
+.grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.grad { display: flex; align-items: center; justify-content: center; gap: .4rem; min-height: 3rem; background: var(--blatt); border: 2px solid var(--linie); border-radius: .5rem; cursor: pointer; position: relative; }
+.grad input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.grad:has(:checked) { background: var(--akzent); border-color: var(--akzent); color: var(--auf-akzent); }
+.grad:has(:focus-visible) { outline: 3px solid var(--akzent); outline-offset: 2px; }
+.textknopf { background: none; border: 0; color: var(--akzent); padding: .5rem 0; margin-bottom: .25rem; text-decoration: underline; }
+.auch { margin: -.75rem 0 1rem; color: var(--leise); }
+.gruppe { border: 0; margin-bottom: .5rem; }
+.gruppe summary { background: var(--blatt); border: 1px solid var(--linie); border-radius: .5rem; font-weight: 600; }
+.gruppe .liste { padding: .5rem 0; }
 .nein { background: var(--blatt); color: var(--nein); border-color: var(--nein); }
 .leiste .leise { background: var(--blatt); color: var(--akzent); border-color: var(--akzent); }
 .leiste { display: flex; gap: .75rem; margin-top: 1rem; }
@@ -57,7 +69,7 @@ progress { flex: 1; height: .5rem; accent-color: var(--akzent); }
 .steckbrief h2 { font-size: 1.7rem; line-height: 1.15; margin: 0; }
 .latein { font: italic 1.2rem/1.4 Georgia, serif; color: var(--leise); margin: .25rem 0 1rem; }
 dl { margin: 0; }
-dl > div { display: grid; grid-template-columns: 6.5rem 1fr; gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--linie); }
+dl > div { display: grid; grid-template-columns: 7rem 1fr; gap: .75rem; padding: .5rem 0; border-top: 1px solid var(--linie); }
 dt { color: var(--leise); } dd { margin: 0; }
 .warnung { background: var(--warn); border-radius: .5rem; padding: .6rem .8rem; margin: .5rem 0; }
 .quelle { margin: .75rem 0 .25rem; }

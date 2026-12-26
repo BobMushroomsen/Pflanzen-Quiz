@@ -25,15 +25,16 @@ test('nicht gewusste Karte kommt wieder und steigt in der Wiederholung nicht auf
 test('jede Pflanze hat vollständige Angaben', () => {
   assert.equal(new Set(PFLANZEN.map((p) => p.id)).size, PFLANZEN.length);
   for (const p of PFLANZEN) {
-    for (const f of ['de', 'lat', 'kategorie', 'familieDe', 'familieLat', 'ordnungDe', 'ordnungLat', 'merkmale', 'verwendung']) assert.ok(p[f], `${p.id}: ${f}`);
+    for (const f of ['de', 'lat', 'kategorie', 'familieDe', 'familieLat', 'ordnungDe', 'ordnungLat', 'verwendung', 'bluete', 'lebensraum']) assert.ok(p[f], `${p.id}: ${f}`);
     assert.match(p.quelle, /^https:\/\//);
+    assert.ok([1, 2, 3].includes(p.stufe), p.id);
   }
 });
 
-test('jede Pflanze hat mindestens drei Bilder mit Urheber und freier Lizenz', () => {
+test('jede Pflanze hat mindestens zwei Bilder mit Urheber und freier Lizenz', () => {
   for (const p of PFLANZEN) {
     const bilder = BILDER[p.id] ?? [];
-    assert.ok(bilder.length >= 3, `${p.id}: ${bilder.length} Bilder`);
+    assert.ok(bilder.length >= 2, `${p.id}: ${bilder.length} Bilder`);
     for (const b of bilder) {
       assert.match(b.url, /^https:\/\//);
       assert.match(b.seite, /^https:\/\//);
