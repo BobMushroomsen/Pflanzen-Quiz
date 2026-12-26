@@ -1,10 +1,10 @@
 # Pflanzen lernen
 
-Lernkarten mit Fotos von 30 Pflanzen aus Deutschland. Bilder durchklicken, Karte umdrehen, dann nach rechts (gewusst) oder links (nicht gewusst) wischen.
+Lernkarten mit Fotos von 360 Pflanzen in zehn Kategorien und drei Schwierigkeitsgraden. Bilder durchklicken, Karte umdrehen, dann nach rechts (gewusst) oder links (nicht gewusst) wischen.
 
 ## Starten
 
-`index.html` im Browser öffnen. Es gibt nichts zu installieren. Für die Bilder ist eine Internetverbindung nötig. Der Lernstand bleibt im jeweiligen Browser gespeichert.
+`index.html` im Browser öffnen. Es gibt nichts zu installieren. Für die Bilder ist eine Internetverbindung nötig. Der Lernstand bleibt im jeweiligen Browser gespeichert. Unter einer https-Adresse speichert die App angesehene Bilder auf dem Gerät und läuft dann auch offline (`sw.js`).
 
 Als eine einzige Datei zum Weitergeben: `node werkzeuge/einzeldatei.js pflanzen-lernen.html`
 
@@ -15,7 +15,7 @@ Als eine einzige Datei zum Weitergeben: `node werkzeuge/einzeldatei.js pflanzen-
 - `logik.js`: Reihenfolge und Bewertung der Karten
 - `app.js`, `style.css`: Oberfläche
 
-Pflanze ergänzen: Eintrag in `daten/pflanzen.js` anlegen und unter derselben `id` mindestens drei Bilder in `daten/bilder.js` eintragen. Danach prüfen mit `node --test tests/logik.test.js`.
+Pflanze ergänzen: Eintrag in `daten/pflanzen.js` anlegen und unter derselben `id` mindestens zwei Bilder in `daten/bilder.js` eintragen. Danach prüfen mit `node --test tests/logik.test.js`.
 
 ## Bilder
 

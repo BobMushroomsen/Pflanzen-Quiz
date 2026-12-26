@@ -1,5 +1,5 @@
 // Speichert die App und jedes einmal angesehene Bild auf dem Gerät.
-const APP = 'pflanzen-app-v1';
+const APP = 'pflanzen-app-v2';
 const FOTOS = 'pflanzen-fotos';
 const DATEIEN = ['./', 'index.html', 'style.css', 'logik.js', 'app.js', 'daten/pflanzen.js', 'daten/bilder.js', 'manifest.webmanifest', 'symbol-192.png', 'symbol-512.png'];
 

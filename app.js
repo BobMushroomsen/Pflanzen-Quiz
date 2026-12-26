@@ -16,7 +16,7 @@
     ['garten', 'Blumen (Garten und Balkon)'],
   ];
   const GRADE = [[1, 'leicht'], [2, 'mittel'], [3, 'schwer']];
-  const TEILE = { ganz: 'Ganze Pflanze', blatt: 'Blatt', bluete: 'Blüte', frucht: 'Frucht', rinde: 'Rinde', winter: 'Winter' };
+  const TEILE = { ganz: 'Ganze Pflanze', blatt: 'Blatt', bluete: 'Blüte', frucht: 'Frucht', rinde: 'Rinde', winter: 'Winter', ansicht: 'Ansicht' };
   const RUNDE = 10;
   const inhalt = document.getElementById('inhalt');
 

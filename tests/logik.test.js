@@ -41,7 +41,7 @@ test('jede Pflanze hat mindestens zwei Bilder mit Urheber und freier Lizenz', ()
       assert.ok(b.urheber, p.id);
       assert.match(b.lizenz, /^(CC0|CC BY|Public domain)/i);
       assert.doesNotMatch(b.lizenz, /NC|ND/);
-      assert.ok(['ganz', 'blatt', 'bluete', 'frucht', 'rinde', 'winter'].includes(b.teil));
+      assert.ok(['ganz', 'blatt', 'bluete', 'frucht', 'rinde', 'winter', 'ansicht'].includes(b.teil));
     }
   }
 });
