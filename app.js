@@ -127,7 +127,8 @@
       const b = bilder[i];
       const teil = TEILE[b.teil];
       const img = el('img', {
-        src: b.url, draggable: 'false',
+        // Mit CORS geladen, sonst rechnet Chrome jedem gespeicherten Bild mehrere MB an.
+        crossorigin: 'anonymous', src: b.url, draggable: 'false',
         alt: verdeckt ? `Bild ${i + 1}: ${teil}` : `${p.de}: ${teil}`,
         // Einmal neu versuchen, dann das Bild überspringen.
         onerror: () => {
@@ -151,7 +152,11 @@
         el('div', { class: 'unterschrift' },
           el('span', { class: 'teil', 'aria-live': 'polite' }, `${teil} (${i + 1} von ${bilder.length})`),
           bildnachweis(b, !verdeckt)));
-      if (bilder.length > 1) new Image().src = bilder[(i + 1) % bilder.length].url;
+      if (bilder.length > 1) {
+        const naechstes = new Image();
+        naechstes.crossOrigin = 'anonymous';
+        naechstes.src = bilder[(i + 1) % bilder.length].url;
+      }
     };
     const weiter = (d) => { i += d; zeichnen(); };
     zeichnen();
@@ -299,6 +304,12 @@
   }
 
   document.addEventListener('keydown', (e) => { if (tasten && !e.altKey && !e.ctrlKey && !e.metaKey) tasten(e); });
+  // Nur unter einer https-Adresse möglich, nicht als lokale Datei.
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').catch(() => { /* App läuft auch ohne Speicher */ });
+    navigator.storage?.persist?.();
+  }
+
   document.getElementById('zurStart').addEventListener('click', start);
   document.getElementById('zurListe').addEventListener('click', uebersicht);
   start();
