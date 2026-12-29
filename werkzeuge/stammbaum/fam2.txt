@@ -1,0 +1,735 @@
+# Brassicaceae|336–419|3000–4000|+ K2+2 C4 A2+4 G_(2)
+v: Weltweit, Schwerpunkt in den gemäßigten Zonen der Nordhalbkugel, im Mittelmeerraum und in Südwest- und Zentralasien.
+s: Äcker, Ruderalflächen, Wiesen, Felsen, Laubwälder.
+m: Meist ein- bis mehrjährige Kräuter.
+b: Meist wechselständig, oft mit Grundrosette, ungeteilt bis fiederteilig, ohne Nebenblätter.
+g: Vier Kronblätter im Kreuz; 6 Staubblätter, davon 2 kurze außen und 4 lange innen. Traube meist ohne Tragblätter.
+f: Schoten (mindestens dreimal so lang wie breit) oder Schötchen, mit Scheidewand.
+i: Senfölglykoside mit dem Enzym Myrosinase, daraus scharfe Senföle; ölreiche Samen.
+o: Raps und Senf sind bedeutende Bienenweiden; Raupen der Weißlinge leben an der Familie.
+l: Ölpflanzen, Kohlgemüse, Gewürze, Zwischenfrüchte. In der Fruchtfolge ist auf Kohlhernie zu achten.
+n: Raps, Kohl, Senf, Rettich, Meerrettich
+z: Blaukissen, Garten-Silberblatt, Goldlack
+d: Hirtentäschel, Wiesen-Schaumkraut, Knoblauchsrauke
+x: Mohngewächse haben ebenfalls 4 Kronblätter, aber viele Staubblätter. Nachtkerzengewächse haben 8 Staubblätter und unterständigen Fruchtknoten.
+e: Nächste Verwandte sind Cleomaceae und Kaperngewächse.
+# Asteraceae|1600–1700|24000–30000|* K0–oo [C(5) A(5)] G^(2)
+v: Weltweit außer Antarktis, in allen Klimazonen.
+s: Wiesen, Äcker, Brachen, Gebirge, Steppen.
+m: Meist Kräuter, seltener Sträucher und Bäume; teils mit Milchsaft.
+b: Meist wechselständig, oft Grundrosette, ungeteilt bis fiederteilig, ohne Nebenblätter.
+g: Viele kleine Blüten in Körben mit gemeinsamer Hülle. Röhrenblüten radiär, Zungenblüten zygomorph; Staubbeutel zu einer Röhre verklebt. Kelch zu Haaren oder Schuppen (Pappus) umgebildet.
+f: Achänen, oft mit Haarschopf als Flugschirm.
+i: Inulin, Sesquiterpenlactone, ätherische Öle; bei Greiskräutern giftige Pyrrolizidinalkaloide.
+o: Zentrale Nahrungsquelle für Bienen, Falter und Schwebfliegen; Samen für Finken.
+l: Öl- und Salatpflanzen, Heilpflanzen; Disteln und Kamillen als Ackerunkräuter.
+n: Sonnenblume, Kopfsalat, Chicorée, Artischocke, Echte Kamille
+z: Dahlie, Chrysantheme, Studentenblume, Zinnie
+d: Löwenzahn, Gänseblümchen, Kornblume, Schafgarbe
+x: Karden und Skabiosen haben ähnliche Köpfe, aber freie Staubbeutel und oft einen Außenkelch.
+e: Nächste Verwandte sind die Calyceraceae, danach die Goodeniengewächse.
+# Papaveraceae|41|800|* K2 C2+2 Aoo G_(2–oo)
+v: Hauptsächlich gemäßigte und subtropische Nordhalbkugel.
+s: Äcker, Schuttflächen, Laubwälder, Mauern.
+m: Meist Kräuter, oft mit weißem, gelbem oder orangefarbenem Milchsaft.
+b: Meist wechselständig, fiederteilig oder geteilt, ohne Nebenblätter.
+g: Kelch fällt beim Aufblühen ab, 4 in der Knospe zerknitterte Kronblätter, viele Staubblätter. Erdrauchverwandte sind disymmetrisch bis zygomorph mit 6 Staubblättern in 2 Bündeln.
+f: Kapseln (Mohn mit Poren), schotenähnliche Kapseln oder Nüsschen (Erdrauch).
+i: Isochinolinalkaloide wie Morphin, Codein, Chelidonin.
+o: Mohn liefert viel Pollen, aber kaum Nektar. Ameisen verbreiten Samen von Schöllkraut und Lerchensporn.
+l: Mohnsamen und Opiate; Anbau von Schlafmohn ist in Deutschland genehmigungspflichtig.
+n: Schlafmohn
+z: Tränendes Herz, Islandmohn, Kalifornischer Mohn
+d: Klatschmohn, Schöllkraut, Hohler Lerchensporn
+x: Kreuzblütler haben nur 6 Staubblätter und 4 Kelchblätter.
+e: Schwester aller übrigen Hahnenfußartigen oder nahe der Basis dieser Ordnung; Erdrauchgewächse sind eingeschlossen.
+# Rubiaceae|626–660|11150–13150|* K0–4 [C(4) A4] G^(2)
+v: Weltweit, größte Vielfalt in den Tropen.
+s: Wälder, Hecken, Wiesen, Äcker.
+m: In Mitteleuropa Kräuter, in den Tropen meist Sträucher und Bäume.
+b: Gegenständig mit Nebenblättern; beim Labkraut scheinbar quirlig, weil die Nebenblätter blattartig sind.
+g: Kleine, verwachsene, meist vierzählige Krone; Kelch oft fast fehlend. Tropische Arten auch fünfzählig.
+f: Spaltfrüchte (Labkraut), Kapseln, Beeren oder Steinfrüchte (Kaffee).
+i: Alkaloide wie Koffein und Chinin, Iridoide, beim Waldmeister Cumarin.
+o: Kletten-Labkraut verbreitet sich mit Hakenborsten im Fell.
+l: Kaffee, Chinarinde, Färberröte. Kletten-Labkraut ist ein wichtiges Unkraut im Getreide.
+n: Kaffee, Chinarindenbaum, Waldmeister
+z: Gardenie
+d: Kletten-Labkraut, Waldmeister, Wiesen-Labkraut
+x: Nelkengewächse haben ebenfalls gegenständige Blätter, aber freie Kronblätter und oberständigen Fruchtknoten.
+e: Schwester aller übrigen Enzianartigen.
+# Caryophyllaceae|83–89|2200–3000|* K5 C5 A5+5 G_(2–5)
+v: Weltweit, Schwerpunkt im Mittelmeerraum, in Westasien und im Himalaja.
+s: Wiesen, Äcker, Wälder, Felsen, Gebirge.
+m: Meist Kräuter mit verdickten Knoten und gabeliger Verzweigung.
+b: Gegenständig, einfach, ganzrandig, meist ohne Nebenblätter.
+g: Kronblätter oft eingeschnitten oder genagelt; Kelch frei (Mieren) oder verwachsen (Nelken, Lichtnelken).
+f: Kapseln, die sich mit Zähnen öffnen, mit freier zentraler Samenanlage.
+i: Triterpensaponine; Blütenfarbstoffe sind Anthocyane statt Betalaine.
+o: Viele Arten werden von Tag- oder Nachtfaltern bestäubt.
+l: Schnittblumen; Vogelmiere als Unkraut. Kornradesamen im Mehl waren früher giftig.
+n: Gewöhnliches Seifenkraut
+z: Bartnelke, Garten-Nelke, Schleierkraut
+d: Vogelmiere, Kuckucks-Lichtnelke, Kornrade
+x: Storchschnabelgewächse haben geschnäbelte Früchte und gelappte Blätter. Labkräuter haben eine verwachsene Krone.
+e: Namensgebend für die Nelkenartigen; verwandt mit den Fuchsschwanzgewächsen.
+# Boraginaceae|148–156|2740|* K5 [C(5) A5] G_(2)
+v: Weltweit von den gemäßigten Breiten bis in die Tropen.
+s: Wegränder, Wiesen, Laubwälder, Äcker.
+m: Meist borstig-rau behaarte Kräuter.
+b: Meist wechselständig, einfach, ohne Nebenblätter.
+g: Blüten in eingerollten Wickeln, die sich beim Blühen aufrollen; Kronröhre oft mit Schlundschuppen. Farbwechsel von rosa nach blau häufig.
+f: Meist vier Klausen (Teilnüsschen), bei Phazelien Kapseln.
+i: Pyrrolizidinalkaloide (leberschädigend), Schleimstoffe, Allantoin, Alkannin.
+o: Sehr nektarreich, wichtige Bienen- und Hummelpflanzen.
+l: Phazelie als Zwischenfrucht und Bienenweide, Borretsch.
+n: Borretsch, Rainfarn-Phazelie, Gewöhnlicher Beinwell
+z: Wald-Vergissmeinnicht, Vanilleblume
+d: Gewöhnlicher Natternkopf, Geflecktes Lungenkraut
+x: Lippenblütler bilden ebenfalls Klausen, haben aber gegenständige Blätter, vierkantige Stängel und Lippenblüten.
+e: Hier im weiten Sinn nach APG IV. Neuere Arbeiten teilen die Raublattartigen in mehrere Familien.
+# Balsaminaceae|2|1000|v K3 C5 A(5) G_(5)
+v: Bergregionen des tropischen Afrikas, Madagaskars und Südasiens; wenige Arten in der gemäßigten Zone.
+s: Feuchte, schattige Wälder, Bachufer.
+m: Saftige Kräuter mit durchscheinenden Stängeln.
+b: Wechselständig, gegenständig oder quirlig, einfach, gezähnt.
+g: Ein Kelchblatt ist zu einem Sporn umgebildet; seitliche Kronblätter paarweise verwachsen, Staubbeutel bilden eine Haube.
+f: Kapsel, die bei Berührung aufspringt und die Samen wegschleudert.
+i: Naphthochinone, Calciumoxalat.
+o: Drüsiges Springkraut verdrängt an Ufern heimische Arten und steht auf der EU-Liste invasiver Arten.
+l: Beet- und Balkonpflanzen.
+n: keine bedeutende Nutzpflanze
+z: Fleißiges Lieschen, Garten-Springkraut
+d: Großes Springkraut; Drüsiges Springkraut eingebürgert
+x: Leinkraut und Lerchensporn haben ebenfalls gespornte Blüten, aber keine aufspringenden saftigen Kapseln.
+e: Früh abzweigende Linie der Heidekrautartigen.
+# Urticaceae|54–56|2625|m: * P4 A4 ; w: * P4 G_1
+v: Weltweit außer in arktischen Klimaten.
+s: Nährstoffreiche Säume, Auen, Gärten, Mauern.
+m: Meist Kräuter, oft mit Brennhaaren.
+b: Gegenständig oder wechselständig, einfach, meist gesägt, mit Nebenblättern.
+g: Kleine grünliche, eingeschlechtige Blüten; Staubblätter schnellen beim Aufblühen nach außen und schleudern den Pollen.
+f: Nüsschen.
+i: In Brennhaaren Histamin, Acetylcholin, Serotonin; Flavonoide, Kieselsäure, Mineralstoffe.
+o: Brennnesseln sind Raupennahrung für Tagpfauenauge, Kleinen Fuchs und Admiral; Stickstoffzeiger.
+l: Fasern (Ramie), Wildgemüse, Tee und Jauche.
+n: Große Brennnessel, Ramie
+z: Kanonierblume
+d: Große Brennnessel, Kleine Brennnessel
+x: Taubnesseln sehen ohne Blüten ähnlich aus, haben aber keine Brennhaare und einen hohlen vierkantigen Stängel.
+e: Nah verwandt mit Maulbeergewächsen und Hanfgewächsen.
+# Plantaginaceae|92|2000|v K(4–5) [C(4–5) A2–4] G_(2)
+v: Weltweit, Schwerpunkt in gemäßigten Zonen.
+s: Wiesen, Wege, Äcker, Waldlichtungen, Gewässer.
+m: Meist Kräuter.
+b: Gegenständig, wechselständig oder als Rosette, einfach; bei Wegerichen mit bogigen Nerven.
+g: Sehr verschieden: Fingerhut und Löwenmaul zweilippig mit 4 Staubblättern, Ehrenpreis mit 2 Staubblättern, Wegerich radiär, vierzählig und windbestäubt.
+f: Kapseln.
+i: Iridoide wie Aucubin, Schleimstoffe, beim Fingerhut herzwirksame Glykoside.
+o: Fingerhut und Löwenmaul sind Hummelblumen; Wegerichpollen ist ein Allergieauslöser.
+l: Spitzwegerich im Futterbau und als Hustenmittel, Digitalis-Wirkstoffe.
+n: Spitzwegerich, Flohsamen-Wegerich
+z: Löwenmaul, Roter Fingerhut
+d: Breitwegerich, Gamander-Ehrenpreis, Gewöhnliches Leinkraut
+x: Königskerzen und Braunwurz gehören zu den Braunwurzgewächsen.
+e: Viele Gattungen wurden nach DNA-Daten aus den früher weit gefassten Braunwurzgewächsen hierher gestellt.
+# Lamiaceae|230|über 7000|v K(5) [C(5) A4] G_(2)
+v: Weltweit, viele Arten im Mittelmeerraum bis Zentralasien.
+s: Wiesen, Wälder, Trockenhänge, Ufer.
+m: Kräuter und Halbsträucher, oft duftend; Stängel meist vierkantig.
+b: Kreuzgegenständig, einfach, ohne Nebenblätter.
+g: Krone mit Ober- und Unterlippe; 4 Staubblätter, bei Salbei nur 2. Blüten in Scheinquirlen.
+f: Klausenfrucht aus vier Teilnüsschen.
+i: Ätherische Öle (Menthol, Thymol, Kampfer), Rosmarinsäure, Bitterstoffe.
+o: Ausgezeichnete Nektarpflanzen für Hummeln und Wildbienen.
+l: Wichtigste Familie der Küchenkräuter und Duftpflanzen.
+n: Echter Salbei, Pfefferminze, Thymian, Rosmarin, Basilikum
+z: Lavendel, Ziersalbei, Buntnessel
+d: Weiße Taubnessel, Kriechender Günsel, Gundermann
+x: Raublattgewächse haben wechselständige, raue Blätter und radiäre Blüten. Brennnesseln haben Brennhaare.
+e: Gehört mit den Sommerwurzgewächsen zu einer Gruppe innerhalb der Lippenblütlerartigen; Eisenkrautgewächse stehen weiter entfernt.
+# Linaceae|10–16|290|* K5 C5 A5 G_(5)
+v: Fast weltweit.
+s: Magerrasen, Wiesen, Äcker.
+m: Meist zarte Kräuter, in den Tropen auch Gehölze.
+b: Meist wechselständig, einfach, schmal, ungestielt.
+g: Fünf leicht abfallende Kronblätter, oft himmelblau; Staubblätter am Grund verbunden.
+f: Kapsel mit bis zu 10 Samen.
+i: Fettes Öl mit viel alpha-Linolensäure, Schleimstoffe, cyanogene Glykoside, Lignane.
+o: Blüten für Wildbienen; einige Arten auf Magerrasen gefährdet.
+l: Alte Faser- und Ölpflanze: Leinen, Leinsamen, Leinöl.
+n: Saat-Lein
+z: Ausdauernder Lein, Roter Lein
+d: Purgier-Lein
+x: Glockenblumen haben eine verwachsene Krone. Nelkengewächse haben gegenständige Blätter.
+e: Eine von 36 Familien der formenreichen Malpighienartigen.
+# Amaranthaceae|176|2050–2500|* P5 A5 G_(2–3)
+v: Weltweit, viele Arten auf salzigen und trockenen Böden.
+s: Äcker, Schuttplätze, Salzwiesen, Halbwüsten.
+m: Meist Kräuter, oft mehlig bestäubt oder sukkulent.
+b: Meist wechselständig, einfach, ohne Nebenblätter.
+g: Kleine unscheinbare Blüten ohne Kronblätter in dichten Knäueln, meist windbestäubt.
+f: Nüsse oder Deckelkapseln.
+i: Betalaine, Oxalate, Saponine; Zucker in der Rübe.
+o: Salz- und Stickstoffzeiger, Samen für Vögel. Viele Arten mit C4-Photosynthese.
+l: Zuckerrübe als wichtige Ackerkultur; Weißer Gänsefuß als Konkurrenz in Hackfrüchten.
+n: Zuckerrübe, Rote Bete, Spinat, Mangold, Quinoa
+z: Garten-Fuchsschwanz, Hahnenkamm
+d: Weißer Gänsefuß, Queller
+x: Knöterichgewächse haben eine Blattscheide am Knoten. Schwarzer Nachtschatten hat auffällige weiße Blüten.
+e: Schließt nach APG IV die Gänsefußgewächse (Chenopodiaceae) ein; einige Autoren trennen sie weiterhin.
+# Primulaceae|58|2590|* K(5) [C(5) A5!] G_(5)
+v: Weltweit; krautige Arten vor allem in der gemäßigten Nordhalbkugel.
+s: Wiesen, Laubwälder, Gebirge, Äcker.
+m: In Mitteleuropa Kräuter, oft mit Rosette; in den Tropen auch Gehölze.
+b: Rosettig, gegenständig oder wechselständig, einfach.
+g: Fünf Staubblätter stehen direkt vor den Kronzipfeln. Primeln haben zwei Blütentypen mit langem oder kurzem Griffel.
+f: Kapseln, beim Gauchheil mit Deckel; freie zentrale Samenanlage.
+i: Triterpensaponine, Flavonoide, Primin (hautreizend).
+o: Frühe Nektarquelle für Hummeln und Falter.
+l: Schlüsselblume als Hustenmittel, wirtschaftlich vor allem Zierpflanzen.
+n: Echte Schlüsselblume
+z: Kissen-Primel, Alpenveilchen
+d: Hohe Schlüsselblume, Acker-Gauchheil
+x: Raublattgewächse haben borstige Haare und Klausen.
+e: Schließt heute die Myrsinengewächse ein.
+# Violaceae|23|800–1000|v K5 C5 A5 G_(3)
+v: Weltweit; Veilchen vor allem in der gemäßigten Nordhalbkugel und den Anden.
+s: Wälder, Wiesen, Äcker, Gebirge.
+m: In Mitteleuropa Kräuter, in den Tropen auch Sträucher und Bäume.
+b: Meist wechselständig, einfach, oft herzförmig, mit Nebenblättern.
+g: Unteres Kronblatt mit Sporn; Staubblätter kegelförmig um den Griffel. Oft zusätzlich geschlossene, selbstbestäubende Blüten.
+f: Dreiklappige Kapsel.
+i: Schleimstoffe, Salicylate, Flavonoide, Cyclotide, Duftstoff Ionon.
+o: Veilchen sind Raupennahrung der Perlmutterfalter; Ameisen verbreiten die Samen.
+l: Zierpflanzen, Duftstoff, Heiltee; Acker-Stiefmütterchen als Ackerbeikraut.
+n: März-Veilchen, Acker-Stiefmütterchen
+z: Garten-Stiefmütterchen, Horn-Veilchen
+d: Wald-Veilchen, Acker-Stiefmütterchen
+x: Springkraut hat ebenfalls einen Sporn, aber saftige Stängel. Alpenveilchen ist ein Primelgewächs.
+e: Gehört zu den Malpighienartigen; verwandt mit Passionsblumen- und Weidengewächsen.
+# Polygonaceae|48|1200|* P3+3 A6 G_(3)
+v: Hauptsächlich nördliche gemäßigte Zonen.
+s: Äcker, Wiesen, Ufer, Wege.
+m: Meist Kräuter mit knotigen Stängeln.
+b: Wechselständig, einfach; Nebenblätter zu einer Blattscheide (Ochrea) um den Stängel verwachsen.
+g: Kleine Blüten mit 3 bis 6 kronblattartigen oder grünen Hüllblättern und meist 5 bis 8 Staubblättern. Die Formel gilt für Ampfer und Rhabarber.
+f: Dreikantige oder linsenförmige Nüsse, oft von der Hülle umgeben.
+i: Oxalsäure, Gerbstoffe, Anthrachinone, Rutin.
+o: Raupennahrung für Feuerfalter; Staudenknöteriche sind invasiv.
+l: Buchweizen, Rhabarber, Sauerampfer; Ampfer als Grünlandunkraut.
+n: Echter Buchweizen, Rhabarber, Wiesen-Sauerampfer
+z: Schlingknöterich, Kerzenknöterich
+d: Vogelknöterich, Floh-Knöterich, Stumpfblättriger Ampfer
+x: Fuchsschwanzgewächse haben keine Blattscheide.
+e: Schwestergruppe der Bleiwurzgewächse innerhalb der Nelkenartigen.
+# Euphorbiaceae|300|7500|m: * P0 A1 ; w: * P0 G_(3)
+v: Weltweit, größte Vielfalt in den Tropen.
+s: Äcker, Trockenrasen, Wälder, Wüsten.
+m: Kräuter, Sträucher, Bäume und Sukkulenten, oft mit weißem Milchsaft.
+b: Meist wechselständig, einfach, meist mit Nebenblättern.
+g: Die Formel gilt für Wolfsmilch: Eine weibliche und viele männliche, auf je ein Staubblatt reduzierte Blüten bilden ein Scheinblütchen (Cyathium). Bingelkraut mit 3 Hüllblättern.
+f: Spaltkapsel aus drei Teilen, beim Bingelkraut zwei.
+i: Hautreizende Diterpenester im Milchsaft, fettes Öl; Rizin in Rizinussamen.
+o: Raupe des Wolfsmilchschwärmers lebt an Zypressen-Wolfsmilch; Ameisen verbreiten Samen.
+l: Maniok als Grundnahrungsmittel, Kautschuk, Rizinusöl.
+n: Maniok, Kautschukbaum, Rizinus
+z: Weihnachtsstern, Christusdorn
+d: Zypressen-Wolfsmilch, Garten-Wolfsmilch, Wald-Bingelkraut
+x: Sukkulente Wolfsmilcharten ähneln Kakteen, haben aber Milchsaft.
+e: Durch DNA-Daten deutlich verkleinert; Phyllanthaceae, Picrodendraceae und Putranjivaceae sind heute eigene Familien.
+# Apiaceae|434|3780|* K5 C5 A5 G^(2)
+v: Weltweit, Schwerpunkt in den nördlichen gemäßigten Zonen.
+s: Wiesen, Wegränder, Wälder, Ufer.
+m: Meist zwei- bis mehrjährige Kräuter mit hohlen Stängeln, oft aromatisch.
+b: Wechselständig, meist mehrfach gefiedert, Blattstiel mit deutlicher Scheide.
+g: Kleine, meist weiße Blüten in Doppeldolden; Kelch oft winzig.
+f: Spaltfrucht aus zwei gerippten Teilfrüchten mit Ölgängen.
+i: Ätherische Öle, Cumarine, bei einigen Arten phototoxische Furanocumarine, im Schierling Coniin.
+o: Leicht zugänglicher Nektar für Fliegen, Käfer und Wespen; Raupennahrung des Schwalbenschwanzes.
+l: Gemüse und Gewürze. Giftige und essbare Arten sehen sich gefährlich ähnlich.
+n: Möhre, Sellerie, Pastinake, Kümmel, Petersilie
+z: Edeldistel, Große Sterndolde
+d: Giersch, Wiesen-Kerbel, Wiesen-Bärenklau, Gefleckter Schierling
+x: Holunder und Schneeball haben gegenständige Blätter und Holz. Schafgarbe ist ein Korbblütler mit Körbchen.
+e: Nah verwandt mit den Araliengewächsen.
+# Onagraceae|17–24|650|* K4 C4 A4+4 G^(4)
+v: Weltweit, größte Vielfalt im westlichen Nordamerika.
+s: Lichtungen, Brachen, Bahndämme, Ufer.
+m: Meist Kräuter, Fuchsien als Sträucher.
+b: Wechselständig, gegenständig oder quirlig, einfach.
+g: Vier Kelch- und vier Kronblätter, 8 Staubblätter, langer unterständiger Fruchtknoten, oft mit Achsenbecher.
+f: Kapseln, bei Fuchsien Beeren, beim Hexenkraut Nüsschen.
+i: Gerbstoffe, in Nachtkerzensamen gamma-Linolensäure.
+o: Nachtkerzen öffnen sich abends für Nachtfalter; Weidenröschen besiedeln Brand- und Kahlflächen.
+l: Nachtkerzenöl, Zierpflanzen.
+n: Gemeine Nachtkerze
+z: Fuchsie, Prachtkerze
+d: Schmalblättriges Weidenröschen; Gemeine Nachtkerze eingebürgert
+x: Kreuzblütler haben 6 Staubblätter und oberständigen Fruchtknoten.
+e: Schwestergruppe der Weiderichgewächse.
+# Geraniaceae|5–6|750–805|* K5 C5 A5+5 G_(5)
+v: Gemäßigte und subtropische Gebiete, viele Pelargonien in Südafrika.
+s: Wiesen, Waldsäume, Mauern, Äcker.
+m: Meist Kräuter, teils mit Duftdrüsen.
+b: Gegen- oder wechselständig, handförmig gelappt oder gefiedert, mit Nebenblättern.
+g: Radiäre Blüten mit 10 Staubblättern; Pelargonien zygomorph mit Kelchsporn, Reiherschnabel nur 5 fruchtbare Staubblätter.
+f: Spaltfrucht mit langem Schnabel, die Samen oft wegschleudert.
+i: Gerbstoffe (Geraniin), ätherische Öle.
+o: Beliebt bei Wildbienen; eine Sandbiene ist auf Storchschnabel spezialisiert.
+l: Balkonpflanzen, Geraniumöl.
+n: Rosen-Pelargonie (Duftöl)
+z: Zonal-Pelargonie (Geranie), Pracht-Storchschnabel
+d: Wiesen-Storchschnabel, Stinkender Storchschnabel
+x: Malven haben verwachsene Staubblätter. Hahnenfuß hat ähnliche Blätter, aber viele Staubblätter.
+e: Namensgebend für die Storchschnabelartigen.
+# Amaryllidaceae|73|1600|* P3+3 A3+3 G^(3)
+v: Weltweit, besonders Südafrika, Mittelmeerraum, Südamerika.
+s: Laubwälder, Wiesen, trockene Hänge.
+m: Meist Zwiebelpflanzen.
+b: Grundständig, meist linealisch oder röhrig, parallelnervig; Bärlauch mit gestielten breiten Blättern.
+g: Doldenartiger Blütenstand mit Hüllblättern. Narzissen mit Nebenkrone. Beim Lauch ist der Fruchtknoten oberständig.
+f: Kapseln.
+i: Lauchöle mit Schwefel (Allicin) bei Lauch; Alkaloide wie Lycorin und Galantamin bei Narzisse und Schneeglöckchen.
+o: Frühblüher für Bienen; Ameisen verbreiten Samen.
+l: Zwiebelgemüse, Schnittblumen, Galantamin als Arzneistoff.
+n: Küchenzwiebel, Knoblauch, Porree, Schnittlauch
+z: Gelbe Narzisse, Ritterstern
+d: Bärlauch, Kleines Schneeglöckchen
+x: Bärlauch wird mit Maiglöckchen und Herbstzeitlose verwechselt, beide sind giftig. Nur Bärlauch riecht nach Knoblauch.
+e: Schließt nach APG die Lauchgewächse ein; Schwester der Spargelgewächse.
+# Asparagaceae|150|2500|* P3+3 A3+3 G_(3)
+v: Weltweit, außer in den kältesten Gebieten.
+s: Laubwälder, Wiesen, Trockengebiete.
+m: Stauden mit Rhizom, Zwiebel oder Knolle, auch Sträucher und Bäume.
+b: Wechselständig oder grundständig, einfach, parallelnervig; beim Spargel schuppenförmig reduziert.
+g: Sechs gleichartige, oft glockig verwachsene Blütenhüllblätter. Schattenblümchen vierzählig.
+f: Beeren oder Kapseln.
+i: Steroidsaponine, beim Maiglöckchen herzwirksame Glykoside.
+o: Schattenstauden der Laubwälder, Hyazinthen und Traubenhyazinthen für frühe Bienen.
+l: Spargel als wertvolles Gemüse, Agaven für Fasern und Tequila.
+n: Gemüsespargel, Agave
+z: Hyazinthe, Traubenhyazinthe, Funkie
+d: Maiglöckchen, Vielblütige Weißwurz
+x: Maiglöckchen nicht mit Bärlauch verwechseln: Es riecht nicht nach Knoblauch.
+e: Fasst mehrere frühere Familien zusammen; Schwester der Amaryllisgewächse.
+# Hypericaceae|6–9|500–600|* K5 C5 A(oo) G_(3)
+v: Weltweit in gemäßigten Zonen und tropischen Gebirgen.
+s: Magerwiesen, Waldränder, Wegränder.
+m: Kräuter und Sträucher, seltener Bäume.
+b: Gegenständig, einfach, ganzrandig, oft durchscheinend punktiert, ohne Nebenblätter.
+g: Gelbe Kronblätter; viele Staubblätter in 3 oder 5 Bündeln.
+f: Kapseln, seltener Beeren.
+i: Hypericin (rot, lichtsensibilisierend), Hyperforin, Flavonoide.
+o: Pollenblumen ohne Nektar.
+l: Johanniskraut als Arzneipflanze; für Weidetiere bei Sonne schädlich.
+n: Echtes Johanniskraut
+z: Großblütiges Johanniskraut
+d: Echtes Johanniskraut, Geflecktes Johanniskraut
+x: Jakobs-Greiskraut hat Körbchen und fiederteilige, wechselständige Blätter.
+e: Nah verwandt mit den Blütentangen (Podostemaceae). Gattungs- und Artenzahl gerundete Richtwerte.
+# Colchicaceae|17–21|200–225|* P3+3 A3+3 G_(3)
+v: Gemäßigte Gebiete bis Tropen, fast weltweit, nicht ursprünglich in Südamerika.
+s: Feuchte Wiesen, Steppen, Gebirge.
+m: Stauden mit Knollen oder Rhizomen.
+b: Grundständig oder wechselständig, einfach, parallelnervig, ganzrandig.
+g: Sechs Blütenhüllblätter, frei oder zu langer Röhre verwachsen; bei der Herbstzeitlose sitzt der Fruchtknoten unter der Erde.
+f: Kapseln, selten Beeren.
+i: Colchicin, sehr giftig.
+o: Herbstzeitlose ist späte Bienenpflanze.
+l: Colchicin als Gichtmittel und in der Pflanzenzüchtung. Giftig für Weidetiere, auch im Heu.
+n: Herbstzeitlose (Arzneistoff)
+z: Garten-Herbstzeitlose, Ruhmeskrone
+d: Herbstzeitlose
+x: Krokusse blühen ähnlich, haben aber 3 Staubblätter. Blätter werden mit Bärlauch verwechselt, tödlich giftig.
+e: Gehört zu den Lilienartigen.
+# Campanulaceae|85–86|2000–2300|* K5 C(5) A5 G^(3)
+v: Weltweit, viele Arten in gemäßigten Zonen und tropischen Gebirgen.
+s: Wiesen, Waldsäume, Felsen, Gebirge.
+m: Meist Kräuter mit Milchsaft.
+b: Wechselständig, einfach, ohne Nebenblätter.
+g: Glockige Krone; Pollen wird vom Griffel aus der Blüte geschoben. Lobelien zygomorph mit 2 Fruchtblättern.
+f: Kapseln, die sich mit Poren öffnen, seltener Beeren.
+i: Inulin, Polyacetylene, bei Lobelien Piperidinalkaloide.
+o: Mehrere Wildbienenarten sind auf Glockenblumen spezialisiert.
+l: Zierpflanzen, Rapunzel-Glockenblume früher als Gemüse.
+n: Rapunzel-Glockenblume, Ballonblume (Ostasien)
+z: Männertreu, Marien-Glockenblume
+d: Rundblättrige Glockenblume, Wiesen-Glockenblume
+x: Enziane haben gegenständige Blätter und oberständigen Fruchtknoten.
+e: Früh abzweigende Linie innerhalb der Asternartigen.
+# Oxalidaceae|5|780|* K5 C5 A5+5 G_(5)
+v: Weltweit außer in sehr kalten Gebieten, Schwerpunkt in Tropen und Subtropen.
+s: Schattige Wälder, Gärten.
+m: Meist Kräuter mit Rhizomen, Zwiebeln oder Knollen, auch Bäume.
+b: Meist kleeartig dreizählig, falten sich nachts.
+g: Radiäre fünfzählige Blüten mit 10 Staubblättern und 5 Griffeln.
+f: Kapseln oder Beeren (Sternfrucht).
+i: Oxalsäure und Oxalate.
+o: Wald-Sauerklee ist Schattenzeiger; Ameisen und Schleudermechanismus verbreiten Samen.
+l: Oka-Knollen in den Anden, Sternfrucht.
+n: Sternfrucht, Oka
+z: Glücksklee
+d: Wald-Sauerklee
+x: Klee gehört zu den Hülsenfrüchtlern und hat ovale statt herzförmiger Blättchen und Schmetterlingsblüten.
+e: Nah verwandt mit den Connaraceae.
+# Lythraceae|31|620–650|* K6 C6 A6+6 G_(2)
+v: Überwiegend Tropen, einige Arten in gemäßigten Zonen.
+s: Ufer, Gräben, Sümpfe.
+m: Kräuter, Sträucher und Bäume.
+b: Meist gegenständig oder quirlig, einfach, ganzrandig.
+g: Blüten mit röhrigem Achsenbecher, in der Knospe zerknitterte Kronblätter. Blutweiderich mit drei Griffellängen.
+f: Kapseln, beim Granatapfel eine Beere mit fleischigen Samen.
+i: Gerbstoffe, bei Henna der Farbstoff Lawson.
+o: Blutweiderich ist eine wichtige Insektenpflanze an Gewässern, in Nordamerika invasiv.
+l: Granatapfel, Henna.
+n: Granatapfel, Hennastrauch
+z: Kräuselmyrte, Köcherblümchen
+d: Blutweiderich
+x: Weidenröschen haben vier Kronblätter und unterständigen Fruchtknoten.
+e: Schwestergruppe der Nachtkerzengewächse.
+# Araceae|115–129|3270–4025|m: * P0 A3–4 ; w: * P0 G_1
+v: Überwiegend Tropen, einige Arten in gemäßigten Zonen.
+s: Feuchte Laubwälder, Sümpfe, Gewässer.
+m: Stauden, Kletterpflanzen und winzige Wasserpflanzen (Wasserlinsen).
+b: Meist wechselständig oder grundständig, einfach, oft pfeilförmig mit Netznerven.
+g: Kleine Blüten am Kolben, umgeben von einem Hochblatt (Spatha). Formel für den Aronstab; andere Gattungen haben Blütenhülle und zwittrige Blüten.
+f: Beeren.
+i: Calciumoxalat-Nadeln, schleimhautreizend.
+o: Aronstab ist eine Kesselfalle für Schmetterlingsmücken und erwärmt seinen Kolben.
+l: Taro als Grundnahrungsmittel, viele Zimmerpflanzen.
+n: Taro
+z: Einblatt, Fensterblatt, Flamingoblume
+d: Gefleckter Aronstab, Kleine Wasserlinse
+x: Junge Blätter ähneln Bärlauch und Sauerampfer; sie sind pfeilförmig mit netzartigen Nerven.
+e: Größte Familie der Froschlöffelartigen, dort eine früh abzweigende Linie. Kalmus gehört in eine eigene Ordnung.
+# Nymphaeaceae|5|58–75|* K4–5 Coo Aoo G_(oo)
+v: Fast weltweit in Süßgewässern.
+s: Stehende und langsam fließende Gewässer.
+m: Wasserpflanzen mit kräftigem Rhizom.
+b: Schwimmblätter lang gestielt, rundlich mit tiefem Einschnitt; Teichrose auch mit Unterwasserblättern.
+g: Große Einzelblüten mit vielen spiraligen Teilen. Teichrose mit 5 gelben Kelchblättern; bei Seerosen ist der Fruchtknoten mit den Staubblättern verwachsen (halbunterständig).
+f: Schwammige, beerenartige Früchte.
+i: Alkaloide (Nupharin, Nymphaein), Gerbstoffe.
+o: Schattenspender und Laichplatz in Teichen; Bestäubung durch Käfer und Fliegen.
+l: Teichpflanzen.
+n: in Teilen Asiens und Afrikas als Speise genutzte Seerosen
+z: Seerosen-Sorten, Amazonas-Riesenseerose
+d: Weiße Seerose, Gelbe Teichrose
+x: Lotosblumen sehen ähnlich aus, gehören aber zu den Silberbaumartigen.
+e: Eine der ältesten Linien der Bedecktsamer, zweigt gleich nach Amborella ab.
+# Aristolochiaceae|7|500|* P(3) A6+6 G^(6)
+v: Weltweit außer Arktis, Schwerpunkt in den Tropen.
+s: Laubwälder, Weinberge, Auen.
+m: Kräuter und Lianen.
+b: Wechselständig, meist gestielt, herz- oder nierenförmig, ganzrandig.
+g: Dreizählige Blütenhülle aus einem Kreis; Haselwurz radiär mit 12 Staubblättern, Osterluzei mit zygomorpher Kesselfalle.
+f: Kapseln.
+i: Aristolochiasäuren (krebserregend, nierenschädigend), ätherische Öle.
+o: Osterluzei ist Raupennahrung des Osterluzeifalters; Ameisen verbreiten Haselwurzsamen.
+l: Früher Heilpflanzen, heute wegen Giftigkeit nicht mehr verwendet.
+n: keine bedeutende Nutzpflanze
+z: Pfeifenwinde, Haselwurz
+d: Haselwurz, Gewöhnliche Osterluzei
+x: Scharbockskraut hat ähnliche, aber kleinere Blätter und gelbe Blüten.
+e: Gehört mit den Pfeffergewächsen zu den Magnoliiden, trotz dreizähliger Blüten nicht zu den Einkeimblättrigen.
+# Iridaceae|66|über 2000|* P3+3 A3 G^(3)
+v: Weltweit, größte Vielfalt im südlichen Afrika.
+s: Ufer, Trockenrasen, Gebirgswiesen, Gärten.
+m: Stauden mit Rhizom, Knolle oder Zwiebel.
+b: Zweizeilig, schwertförmig, Ober- und Unterseite gleich; Krokus mit schmalen Blättern und weißem Mittelstreif.
+g: Drei Staubblätter; bei Schwertlilien Griffeläste kronblattartig. Montbretien zygomorph.
+f: Dreifächrige Kapseln.
+i: Irone (Veilchenduft), Isoflavone, im Safran Crocin und Safranal.
+o: Blüten für Hummeln; Sumpf-Schwertlilie besiedelt Ufer.
+l: Safran als teures Gewürz, Schnittblumen.
+n: Safran
+z: Deutsche Schwertlilie, Gladiole, Montbretie, Krokus
+d: Sumpf-Schwertlilie, Sibirische Schwertlilie
+x: Amaryllis- und Liliengewächse haben 6 Staubblätter.
+e: Gehört zu den Spargelartigen, nicht zu den Lilienartigen.
+# Poaceae|780|12000|v P2 A3 G_(2)
+v: Weltweit in nahezu allen Landlebensräumen.
+s: Wiesen, Äcker, Steppen, Ufer, Dünen, Wälder.
+m: Meist Kräuter mit hohlen, knotigen, runden Halmen; Bambus verholzt.
+b: Zweizeilig, mit Blattscheide, Blatthäutchen und schmaler, parallelnerviger Spreite.
+g: Kleine Blüten zwischen Deck- und Vorspelze in Ährchen. Blütenhülle auf 2 Schwellkörper reduziert, 3 Staubblätter, 2 federige Narben.
+f: Karyopse (Getreidekorn), Frucht- und Samenschale verwachsen.
+i: Stärke, Eiweiß (Gluten), Kieselsäure, Zucker beim Zuckerrohr.
+o: Prägt Wiesen, Steppen und Savannen; windbestäubt, häufiger Allergieauslöser.
+l: Wichtigste Familie für die Welternährung: Getreide, Futtergräser, Zuckerrohr.
+n: Weizen, Mais, Reis, Gerste, Roggen, Hafer
+z: Pampasgras, Chinaschilf
+d: Schilfrohr, Knäuelgras, Rot-Schwingel
+x: Sauergräser haben meist dreikantige, knotenlose Stängel und dreizeilige Blätter. Binsen haben sechsteilige Blüten.
+e: Nächste Verwandte sind Joinvilleaceae und Ecdeiocoleaceae.
+# Typhaceae|2|35|m: * P3–oo A3 ; w: * P3–oo G_1
+v: Tropische bis gemäßigte Gebiete weltweit.
+s: Ufer von Seen, Teichen und Gräben.
+m: Sumpf- und Wasserpflanzen mit Rhizomen.
+b: Zweizeilig, lang, bandförmig, parallelnervig.
+g: Eingeschlechtige, windbestäubte Blüten; männliche über den weiblichen. Rohrkolben mit Haaren statt Hüllblättern.
+f: Kleine Nüsse mit Flughaaren (Rohrkolben) oder Steinfrüchte (Igelkolben).
+i: Stärke in den Rhizomen, Flavonoide im Pollen.
+o: Uferbefestigung, Brutplatz für Schilfvögel, Nährstoffentzug aus Gewässern.
+l: Paludikultur auf nassen Mooren, Dämmstoff, Flechtmaterial.
+n: Breitblättriger Rohrkolben (Dämmstoff)
+z: Zwerg-Rohrkolben
+d: Breitblättriger Rohrkolben, Ästiger Igelkolben
+x: Schilfrohr hat Rispen und Blätter mit Haarkranz statt Blatthäutchen.
+e: Früh abzweigende Linie der Süßgrasartigen; Igelkolben gehören seit APG III dazu.
+# Juncaceae|8|430|* P3+3 A3+3 G_(3)
+v: Weltweit in gemäßigten und arktischen Regionen.
+s: Feuchtwiesen, Ufer, Moore, magere Wiesen und Wälder.
+m: Meist Stauden, oft in Horsten.
+b: Meist grundständig und dreizeilig; Binsen rund und kahl, Hainsimsen flach und bewimpert.
+g: Kleine bräunliche, sechsteilige Blüten wie eine Miniaturlilie, windbestäubt.
+f: Kapseln, bei Hainsimsen dreisamig, bei Binsen vielsamig.
+i: Flavonoide, Kieselsäure ist im Unterschied zu Sauergräsern kaum vorhanden.
+o: Zeigen Nässe und Bodenverdichtung an.
+l: Weideunkraut auf nassem Grünland, früher Flechtmaterial und Lampendochte.
+n: Flatter-Binse (Flechtmaterial)
+z: Korkenzieher-Binse
+d: Flatter-Binse, Feld-Hainsimse
+x: Süß- und Sauergräser haben keine sechsteilige Blütenhülle.
+e: Nah verwandt mit den Sauergrasgewächsen.
+# Cyperaceae|98–109|5500|* P0–oo A3 G_(2–3)
+v: Fast weltweit.
+s: Moore, Nasswiesen, Ufer, Wälder.
+m: Meist Stauden mit markgefüllten, oft dreikantigen Stängeln ohne Knoten.
+b: Dreizeilig, mit geschlossener Scheide und schmaler Spreite.
+g: Kleine Blüten in Ährchen, windbestäubt; Hülle fehlt oder besteht aus Borsten. Seggen eingeschlechtig mit Fruchtschlauch.
+f: Nüsse, beim Wollgras mit langen weißen Haaren.
+i: Kieselsäure, Gerbstoffe.
+o: Torfbildner, prägen Moore und Nasswiesen.
+l: Früher Streuwiesen; geringer Futterwert. Papyrus als Schreibmaterial.
+n: Papyrus, Erdmandel
+z: Zier-Seggen, Zypergras
+d: Schmalblättriges Wollgras, Sumpf-Segge
+x: Süßgräser haben runde, knotige Halme und zweizeilige Blätter.
+e: Nah verwandt mit den Binsengewächsen.
+# Dryopteridaceae|26|2100|-
+v: Fast weltweit, viele Arten in tropischen Gebirgen.
+s: Schattige, feuchte Wälder, Schluchten, Mauern.
+m: Farne mit kräftigem, schuppigem Rhizom.
+b: Wedel meist in Trichtern, ein- bis mehrfach gefiedert, jung eingerollt; Stiel mit Spreuschuppen.
+g: Keine Blüten. Sporenkapseln in runden Häufchen (Sori) unter den Wedeln, meist mit nierenförmigem oder schildförmigem Schleier.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: Phloroglucine (Filicin), giftig.
+o: Prägen die Krautschicht feuchter Wälder.
+l: Gartenfarne; Wurmfarn früher als Wurmmittel.
+n: Echter Wurmfarn (historisches Wurmmittel)
+z: Rotschleierfarn, Schildfarn
+d: Echter Wurmfarn, Breitblättriger Dornfarn
+x: Frauenfarn hat feinere Wedel und strichförmige bis hakenförmige Sori.
+e: Gehört zu den Tüpfelfarnartigen (PPG I).
+# Equisetaceae|1|15–20|-
+v: Fast weltweit, nicht ursprünglich in Australien und Neuseeland.
+s: Äcker, Ufer, feuchte Wälder.
+m: Stauden mit gegliederten, gerippten, oft hohlen Stängeln und tiefem Rhizom.
+b: Winzige Schuppenblätter in Wirteln, zu einer gezähnten Scheide verwachsen; Seitenäste ebenfalls in Wirteln.
+g: Keine Blüten. Sporenkapseln in zapfenartigen Ähren an der Stängelspitze.
+f: Keine Früchte oder Samen, Sporen mit beweglichen Bändern.
+i: Kieselsäure, Flavonoide; beim Sumpf-Schachtelhalm giftiges Palustrin.
+o: Einzige Überlebende einer Gruppe, die im Karbon baumgroß war.
+l: Hartnäckiges Unkraut auf feuchten Äckern; einige Arten giftig für Weidetiere.
+n: Acker-Schachtelhalm (Heilpflanze), Winter-Schachtelhalm (Schleifmittel)
+z: Winter-Schachtelhalm
+d: Acker-Schachtelhalm, Sumpf-Schachtelhalm
+x: Tannenwedel hat ähnliche Quirle, ist aber eine Blütenpflanze ohne gezähnte Scheiden.
+e: Eigene, sehr alte Linie der Farne; Schwester aller übrigen Farne nach PPG I. Artenzahl gerundeter Richtwert.
+# Dennstaedtiaceae|10–11|170|-
+v: Weltweit, meist Tropen.
+s: Lichte Wälder, Heiden, Kahlschläge auf saurem Boden.
+m: Farne mit weit kriechendem, behaartem Rhizom.
+b: Große, zwei- bis dreifach gefiederte Wedel, einzeln stehend.
+g: Keine Blüten. Sori am Rand der Blattfiedern, vom umgerollten Rand bedeckt.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: Ptaquilosid (krebserregend), Thiaminase.
+o: Adlerfarn bildet dichte Bestände und unterdrückt andere Pflanzen.
+l: Weideunkraut, giftig für Rinder und Pferde.
+n: Adlerfarn (historisch Einstreu)
+z: keine bedeutende Zierpflanze
+d: Adlerfarn
+x: Wurmfarn wächst in Trichtern, Adlerfarn mit einzelnen, verzweigten Wedeln.
+e: Früh abzweigende Linie der Tüpfelfarnartigen.
+# Polypodiaceae|40–70|1200–1600|-
+v: Weltweit, vor allem Tropen.
+s: Auf Bäumen, Felsen und Mauern.
+m: Farne mit kriechendem, schuppigem Rhizom, oft Aufsitzerpflanzen.
+b: Wedel meist einfach oder einfach fiederteilig, oft ledrig und wintergrün.
+g: Keine Blüten. Runde Sori ohne Schleier unter den Wedeln.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: Süß schmeckende Saponine (Osladin) im Rhizom.
+o: Besiedeln nährstoffarme Felsen und Baumrinde.
+l: Zimmerfarne.
+n: Gewöhnlicher Tüpfelfarn (historische Heilpflanze)
+z: Geweihfarn
+d: Gewöhnlicher Tüpfelfarn
+x: Rippenfarn hat zwei verschiedene Wedeltypen und schmalere Fiedern.
+e: Namensgebend für die Tüpfelfarnartigen. Zahlen je nach Abgrenzung sehr verschieden, gerundete Richtwerte.
+# Aspleniaceae|1–10|700|-
+v: Weltweit, überwiegend Tropen; rund 12 Arten in Deutschland.
+s: Felsen, Mauern, Schluchtwälder.
+m: Meist kleine Farne mit kurzem Rhizom.
+b: Einfach (Hirschzunge) bis mehrfach gefiedert, meist wintergrün.
+g: Keine Blüten. Strichförmige Sori entlang der Nerven, meist mit seitlichem Schleier.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: Gerbstoffe, Flavonoide.
+o: Spezialisten für Fels- und Mauerfugen.
+l: Garten- und Zimmerfarne.
+n: Hirschzungenfarn (historische Heilpflanze)
+z: Nestfarn, Hirschzungenfarn
+d: Mauerraute, Braunstieliger Streifenfarn, Hirschzungenfarn
+x: Frauenfarn und Wurmfarn sind viel größer.
+e: Fast alle Arten gehören zur Gattung Asplenium.
+# Onocleaceae|4|5–8|-
+v: Gemäßigte Nordhalbkugel bis Mexiko.
+s: Bachufer, feuchte Auenwälder.
+m: Farne mit aufrechtem oder kriechendem Rhizom.
+b: Zwei verschiedene Wedeltypen: grüne Trichterwedel und kleinere, braune sporentragende Wedel.
+g: Keine Blüten. Sori in eingerollten Fiedern der braunen Wedel.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: Gerbstoffe; junge Wedel roh unverträglich.
+o: Festigt Bachufer.
+l: Gartenpflanze, junge Triebe in Nordamerika als Gemüse.
+n: Straußenfarn (nur gegarte Triebe)
+z: Straußenfarn, Perlfarn
+d: Straußenfarn, geschützt
+x: Wurmfarn hat keine getrennten braunen Sporenwedel.
+e: Schwester der Rippenfarngewächse.
+# Athyriaceae|3|650|-
+v: Weltweit, viele Arten in Tropen und Ostasien.
+s: Feuchte, schattige Wälder.
+m: Farne mit schuppigem Rhizom.
+b: Wedel zart, meist zwei- bis dreifach gefiedert, sommergrün.
+g: Keine Blüten. Sori strich- bis hakenförmig, meist mit Schleier.
+f: Keine Früchte oder Samen, Verbreitung durch Sporen.
+i: keine belegte Angabe
+o: Häufig in der Krautschicht feuchter Wälder.
+l: Gartenfarne; Gemüsefarn in Asien.
+n: Gemüsefarn (Diplazium esculentum)
+z: Japanischer Regenbogenfarn
+d: Wald-Frauenfarn
+x: Wurmfarn hat derbere Wedel und nierenförmige Schleier.
+e: Früher oft zu den Wurmfarn- oder Wimperfarngewächsen gestellt. Zahlen nach PPG I, gerundet.
+# Liliaceae|16|630|* P3+3 A3+3 G_(3)
+v: Gemäßigte Nordhalbkugel, vor allem Ostasien und Nordamerika.
+s: Laubwälder, Steppen, Bergwiesen.
+m: Stauden, meist mit Zwiebeln.
+b: Meist wechselständig, einfach, parallelnervig, ganzrandig.
+g: Große Blüten mit 6 gleichartigen Hüllblättern und 6 Staubblättern, Nektar am Grund der Hüllblätter.
+f: Kapseln, seltener Beeren.
+i: Tuliposide (hautreizend), Steroidalkaloide bei Fritillarien.
+o: Frühblüher; einige Arten durch Ameisen verbreitet.
+l: Bedeutender Blumenzwiebelanbau, Lilienzwiebeln als Speise in Ostasien.
+n: Lilien-Arten (Speisezwiebel in Ostasien)
+z: Garten-Tulpe, Kaiserkrone, Madonnen-Lilie
+d: Türkenbund-Lilie, Wald-Gelbstern
+x: Taglilien und Narzissen gehören zu den Spargelartigen. Für Katzen sind Lilien stark giftig.
+e: Die frühere Sammelfamilie wurde stark verkleinert.
+# Paeoniaceae|1|32|* K5 C5–10 Aoo G_2–5
+v: Gemäßigtes Eurasien, zwei Arten im westlichen Nordamerika.
+s: Lichte Wälder, Gebüsche, Gärten.
+m: Stauden und Halbsträucher.
+b: Wechselständig, groß, meist doppelt dreizählig geteilt.
+g: Große Einzelblüten mit vielen Staubblättern, Fruchtblätter frei. Gefüllte Sorten häufig.
+f: Balgfrüchte mit roten und schwarzen Samen.
+i: Paeoniflorin, Gerbstoffe.
+o: Ungefüllte Blüten liefern viel Pollen.
+l: Zier- und Schnittstauden, Arzneipflanze in China.
+n: Chinesische Pfingstrose (Arzneipflanze in China)
+z: Chinesische Pfingstrose, Strauch-Pfingstrose
+d: keine in Deutschland heimische Art
+x: Hahnenfußgewächse sind ähnlich gebaut, haben aber keinen bleibenden, laubigen Kelch.
+e: Früher zu den Hahnenfußgewächsen gestellt, gehört nach DNA-Daten zu den Steinbrechartigen.
+# Begoniaceae|2|über 1800|m: v P2–4 Aoo ; w: v P5 G^(3)
+v: Feuchte Tropen und Subtropen, viele Arten in Südamerika.
+s: Schattige, feuchte Wälder; in Mitteleuropa Beete und Balkone.
+m: Saftige Kräuter, oft mit Knollen oder Rhizomen.
+b: Wechselständig, einfach, am Grund auffällig schief, mit Nebenblättern.
+g: Eingeschlechtige Blüten auf einer Pflanze, männliche oft mit 2 großen und 2 kleinen Hüllblättern.
+f: Dreiflügelige Kapseln mit staubfeinen Samen.
+i: Oxalate, Cucurbitacine in Knollen.
+o: In den Tropen Unterwuchspflanzen; gefüllte Sorten ohne Wert für Insekten.
+l: Bedeutende Beet- und Topfpflanzen.
+n: keine bedeutende Nutzpflanze
+z: Eisbegonie, Knollenbegonie, Königsbegonie
+d: keine in Deutschland heimische Art
+x: Durch schiefe Blätter und dreiflügeligen Fruchtknoten unverwechselbar.
+e: Gehört trotz des Aussehens zu den Kürbisartigen.
+# Tropaeolaceae|1|90|v K5 C5 A4+4 G_(3)
+v: Gebirge von Mexiko bis Chile und Argentinien.
+s: Feuchte Gebirgshänge; in Mitteleuropa Gärten.
+m: Kletternde oder kriechende, saftige Kräuter.
+b: Meist wechselständig, lang gestielt, oft schildförmig rund.
+g: Große gespornte Blüten in Gelb, Orange oder Rot.
+f: Spaltfrucht aus drei Teilfrüchten.
+i: Senfölglykoside (Glucotropaeolin), Vitamin C.
+o: In der Heimat von Kolibris bestäubt; hier für Hummeln.
+l: Essbare Blüten und Blätter, Knollen-Kapuzinerkresse in den Anden.
+n: Knollige Kapuzinerkresse, Große Kapuzinerkresse
+z: Große Kapuzinerkresse
+d: keine in Deutschland heimische Art
+x: Durch die schildförmigen Blätter unverwechselbar. Brunnenkresse ist ein Kreuzblütler.
+e: Gehört zu den Kreuzblütlerartigen und bildet wie diese Senföle.
+# Goodeniaceae|12|300–440|v K5 [C(5) A5] G^(2)
+v: Vor allem Australien; einzelne Arten an tropischen Küsten weltweit.
+s: Heiden, Küsten, Trockengebiete.
+m: Kräuter und Sträucher ohne Milchsaft.
+b: Meist wechselständig, einfach, oft ungestielt.
+g: Fächerförmige, einseitig geschlitzte Krone; Pollenbecher unter der Narbe.
+f: Kapseln, Nüsse oder Steinfrüchte.
+i: Iridoide, Inulin.
+o: Tropische Küstenarten werden durch Meeresströmungen und Vögel verbreitet.
+l: Balkonpflanzen.
+n: keine bedeutende Nutzpflanze
+z: Blaue Fächerblume
+d: keine in Deutschland heimische Art
+x: Männertreu (Glockenblumengewächse) hat eine zweilippige statt fächerförmige Krone.
+e: Nächste Verwandte der Korbblütler und Calyceraceae.
+# Asphodelaceae|39–40|900–1000|* P3+3 A3+3 G_(3)
+v: Afrika, Mittelmeerraum, Asien, Australien und Neuseeland.
+s: Trockenhänge, Halbwüsten, Wiesen, Gärten.
+m: Stauden und Sukkulenten, selten baumförmig.
+b: Meist in Rosetten, einfach, parallelnervig, bei Aloe fleischig.
+g: Sechs gleichartige Hüllblätter; Taglilien mit großen, leicht zygomorphen Trichterblüten.
+f: Kapseln, selten Beeren.
+i: Anthrachinone, bei Aloe Aloin und Schleimstoffe.
+o: Taglilienblüten halten nur einen Tag.
+l: Aloe für Kosmetik, Zierstauden.
+n: Echte Aloe
+z: Gelbrote Taglilie, Fackellilie
+d: keine häufige heimische Art; Gelbrote Taglilie verwildert
+x: Lilien haben beblätterte Stängel und Zwiebeln; Taglilien grundständige Blätter.
+e: Umfasst Affodill-, Taglilien- und Grasbaumgewächse. Zahlen aus den Angaben der Unterfamilien summiert.
+# Polemoniaceae|22|330–350|* K(5) [C(5) A5] G_(3)
+v: Hauptsächlich Nordamerika, wenige Arten in Eurasien und Südamerika.
+s: Lichte Wälder, Prärien, Gärten.
+m: Meist Kräuter.
+b: Wechselständig oder gegenständig, einfach oder gefiedert, ohne Nebenblätter.
+g: Teller- oder trichterförmige Krone mit enger Röhre, in der Knospe gedreht; Narbe dreiteilig.
+f: Dreiklappige Kapseln.
+i: Triterpensaponine.
+o: Stauden-Phlox duftet abends und wird von Faltern besucht.
+l: Zierstauden.
+n: keine bedeutende Nutzpflanze
+z: Stauden-Phlox, Polster-Phlox
+d: Blaue Himmelsleiter, selten
+x: Seifenkraut (Nelkengewächse) hat ähnliche Blütenstände, aber freie Kronblätter.
+e: Gehört zu den Heidekrautartigen, nicht zu den früher vermuteten Nachtschattenverwandten.
+# Crassulaceae|35|1400|* K5 C5 A5+5 G_5
+v: Alle Erdteile außer Antarktis, vor allem Trockengebiete; Südafrika und Mexiko artenreich.
+s: Felsen, Mauern, Sandböden, Dächer.
+m: Sukkulente Stauden, Kräuter und kleine Sträucher.
+b: Fleischig, wechselständig, gegenständig oder in Rosetten, ohne Nebenblätter.
+g: Sternförmige Blüten, gleich viele Kelch-, Kron- und Fruchtblätter, meist doppelt so viele Staubblätter. Fruchtblätter fast frei.
+f: Balgfrüchte.
+i: Gerbstoffe, Äpfelsäure, teils Alkaloide.
+o: Speichern nachts Kohlendioxid (CAM-Photosynthese), späte Bienen- und Falterweide.
+l: Dachbegrünung, Zierpflanzen.
+n: Fetthennen für Gründächer
+z: Schöne Fetthenne, Hauswurz, Geldbaum
+d: Scharfer Mauerpfeffer, Große Fetthenne
+x: Steinbrechgewächse haben meist nur 2 Fruchtblätter.
+e: Gehört zu den Steinbrechartigen. Zahlen gerundete Richtwerte.
