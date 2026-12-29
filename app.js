@@ -206,15 +206,15 @@
       el('dl', {},
         zeile('Familie', `${p.familieDe} (`, lat(p.familieLat), ')'),
         zeile('Ordnung', `${p.ordnungDe} (`, lat(p.ordnungLat), ')'),
+        zeile('Merkmale', p.merkmale),
+        zeile('Unterschied', p.unterschied),
         zeile('Lebensraum', p.lebensraum),
         zeile('Blütezeit', p.bluete),
-        p.merkmale ? zeile('Merkmale', p.merkmale) : null,
         zeile('Verwendung', p.verwendung),
         p.essbar ? zeile('Essbar', p.essbar) : null,
-        p.verwechslung ? zeile('Ähnlich', p.verwechslung) : null,
         zeile('Schwierigkeit', `${p.stufe} (${GRADE[p.stufe - 1][1]})`)),
       warnung ? el('p', { class: 'warnung' }, el('strong', {}, 'Achtung: '), warnung) : null,
-      p.essbar ? el('p', { class: 'hinweis' }, 'Angaben zur Essbarkeit sind nicht geprüft. Nicht zum Sammeln verwenden.') : null,
+      p.essbar ? el('p', { class: 'hinweis' }, 'Angaben zu Essbarkeit und Unterschieden sind nicht vollständig geprüft. Nicht zum Sammeln verwenden.') : null,
       el('p', { class: 'quelle' }, extern(p.quelle, 'Mehr auf Wikipedia')));
   }
 

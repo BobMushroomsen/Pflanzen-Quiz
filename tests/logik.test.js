@@ -25,7 +25,7 @@ test('nicht gewusste Karte kommt wieder und steigt in der Wiederholung nicht auf
 test('jede Pflanze hat vollständige Angaben', () => {
   assert.equal(new Set(PFLANZEN.map((p) => p.id)).size, PFLANZEN.length);
   for (const p of PFLANZEN) {
-    for (const f of ['de', 'lat', 'kategorie', 'familieDe', 'familieLat', 'ordnungDe', 'ordnungLat', 'verwendung', 'bluete', 'lebensraum']) assert.ok(p[f], `${p.id}: ${f}`);
+    for (const f of ['de', 'lat', 'kategorie', 'familieDe', 'familieLat', 'ordnungDe', 'ordnungLat', 'verwendung', 'bluete', 'lebensraum', 'merkmale', 'unterschied']) assert.ok(p[f], `${p.id}: ${f}`);
     assert.match(p.quelle, /^https:\/\//);
     assert.ok([1, 2, 3].includes(p.stufe), p.id);
   }
