@@ -17,7 +17,7 @@
   ];
   const GRADE = [[1, 'leicht'], [2, 'mittel'], [3, 'schwer']];
   const TEILE = { ganz: 'Ganze Pflanze', blatt: 'Blatt', bluete: 'Blüte', frucht: 'Frucht', rinde: 'Rinde', winter: 'Winter', ansicht: 'Ansicht' };
-  const RUNDE = 10;
+  const RUNDEN = [10, 30, 50];
   const inhalt = document.getElementById('inhalt');
 
   function laden(name, ersatz) {
@@ -31,6 +31,7 @@
   let auswahl = laden('pflanzen.kategorien', KATEGORIEN.map(([k]) => k));
   let grade = laden('pflanzen.grade', [1]);
   let nurGeprueft = laden('pflanzen.nurGeprueft', false);
+  let laenge = laden('pflanzen.laenge', RUNDEN[0]);
   let runde = null;
   let tasten = null;
 
@@ -80,6 +81,15 @@
       const zahl = el('span', { class: 'zahl' });
       return { k, box, zahl, feld: el('label', { class: 'kategorie' }, box, el('span', { class: 'name' }, name), zahl) };
     });
+    const laengeFelder = RUNDEN.map((n) => el('label', { class: 'grad' },
+      el('input', {
+        type: 'radio', name: 'laenge', checked: laenge === n,
+        onchange: () => {
+          laenge = n;
+          sichern('pflanzen.laenge', laenge);
+          auffrischen();
+        },
+      }), el('strong', {}, String(n))));
     const pruefBox = el('input', {
       type: 'checkbox', checked: nurGeprueft,
       onchange: (e) => {
@@ -102,7 +112,7 @@
       alle.textContent = auswahl.length === KATEGORIEN.length ? 'Alle abwählen' : 'Alle auswählen';
       const n = gewaehlt().length;
       knopf.disabled = n === 0;
-      knopf.textContent = n ? (n === 1 ? '1 Karte lernen' : `${Math.min(RUNDE, n)} Karten lernen`)
+      knopf.textContent = n ? (n === 1 ? '1 Karte lernen' : `${Math.min(laenge, n)} Karten lernen`)
         : !grade.length ? 'Wähle einen Schwierigkeitsgrad'
           : !auswahl.length ? 'Wähle eine Kategorie' : 'Keine Pflanzen in dieser Auswahl';
       anzahl.textContent = `${n} ${n === 1 ? 'Pflanze' : 'Pflanzen'} in deiner Auswahl. Sicher heißt: in ${MAX_STUFE} Runden hintereinander gewusst.`;
@@ -111,6 +121,7 @@
     zeigen(el('section', { class: 'start' },
       el('h1', {}, 'Was möchtest du lernen?'),
       el('fieldset', {}, el('legend', {}, 'Schwierigkeitsgrad'), el('div', { class: 'grade' }, ...gradFelder.map((f) => f.feld))),
+      el('fieldset', {}, el('legend', {}, 'Pflanzen pro Runde'), el('div', { class: 'grade' }, ...laengeFelder)),
       el('fieldset', {}, el('legend', {}, 'Kategorien'), alle, ...katFelder.map((f) => f.feld)),
       ungeprueft ? el('fieldset', {}, el('legend', {}, 'Bilder'),
         el('label', { class: 'kategorie' }, pruefBox, el('span', { class: 'name' }, 'Ungeprüfte Bilder ausblenden'),
@@ -209,7 +220,7 @@
 
   // ---------- Lernrunde ----------
   function neu(pflanzen) {
-    const ids = neueRunde(pflanzen, stand, RUNDE);
+    const ids = neueRunde(pflanzen, stand, laenge);
     runde = { offen: ids, gesamt: ids.length, verfehlt: [] };
     karte();
   }

@@ -1,6 +1,6 @@
 # Pflanzen lernen
 
-Lernkarten mit Fotos von 360 Pflanzen in zehn Kategorien und drei Schwierigkeitsgraden. Bilder durchklicken, Karte umdrehen, dann nach rechts (gewusst) oder links (nicht gewusst) wischen.
+Lernkarten mit Fotos von 360 Pflanzen in zehn Kategorien und drei Schwierigkeitsgraden. Bilder durchklicken, Karte umdrehen, dann nach rechts (gewusst) oder links (nicht gewusst) wischen. Eine Runde hat 10, 30 oder 50 Pflanzen.
 
 ## Starten
 
