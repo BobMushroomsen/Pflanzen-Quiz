@@ -30,6 +30,7 @@
   let stand = laden('pflanzen.stand', {});
   let auswahl = laden('pflanzen.kategorien', KATEGORIEN.map(([k]) => k));
   let grade = laden('pflanzen.grade', [1]);
+  let nurGeprueft = laden('pflanzen.nurGeprueft', false);
   let runde = null;
   let tasten = null;
 
@@ -79,6 +80,14 @@
       const zahl = el('span', { class: 'zahl' });
       return { k, box, zahl, feld: el('label', { class: 'kategorie' }, box, el('span', { class: 'name' }, name), zahl) };
     });
+    const pruefBox = el('input', {
+      type: 'checkbox', checked: nurGeprueft,
+      onchange: (e) => {
+        nurGeprueft = e.target.checked;
+        sichern('pflanzen.nurGeprueft', nurGeprueft);
+      },
+    });
+    const ungeprueft = Object.values(BILDER).flat().filter((b) => b.ungeprueft).length;
     // Zahlen je Kategorie beziehen sich immer auf die gewählten Schwierigkeitsgrade.
     const auffrischen = () => {
       sichern('pflanzen.kategorien', auswahl);
@@ -103,6 +112,9 @@
       el('h1', {}, 'Was möchtest du lernen?'),
       el('fieldset', {}, el('legend', {}, 'Schwierigkeitsgrad'), el('div', { class: 'grade' }, ...gradFelder.map((f) => f.feld))),
       el('fieldset', {}, el('legend', {}, 'Kategorien'), alle, ...katFelder.map((f) => f.feld)),
+      ungeprueft ? el('fieldset', {}, el('legend', {}, 'Bilder'),
+        el('label', { class: 'kategorie' }, pruefBox, el('span', { class: 'name' }, 'Ungeprüfte Bilder ausblenden'),
+          el('span', { class: 'zahl' }, `${ungeprueft} Bilder sind noch nicht geprüft`))) : null,
       el('div', { class: 'startleiste' }, knopf, anzahl)));
   }
 
@@ -113,9 +125,16 @@
       mitQuelle ? ', ' : null, mitQuelle ? extern(b.seite, 'Bildquelle') : null);
   }
 
+  // Hat eine Pflanze kein geprüftes Bild, bleiben die ungeprüften sichtbar.
+  function bilderVon(p) {
+    const alle = BILDER[p.id] ?? [];
+    const geprueft = alle.filter((b) => !b.ungeprueft);
+    return nurGeprueft && geprueft.length ? geprueft : alle.slice();
+  }
+
   // verdeckt: Name und Quelllink bleiben weg, weil beides die Lösung verrät.
   function bilderschau(p, verdeckt) {
-    let bilder = (BILDER[p.id] ?? []).slice();
+    let bilder = bilderVon(p);
     let i = 0;
     const rahmen = el('div', { class: 'schau' });
     const zeichnen = () => {
@@ -151,6 +170,7 @@
           bilder.length > 1 ? pfeil(1, '›', 'Nächstes Bild') : null),
         el('div', { class: 'unterschrift' },
           el('span', { class: 'teil', 'aria-live': 'polite' }, `${teil} (${i + 1} von ${bilder.length})`),
+          b.ungeprueft ? el('span', { class: 'ungeprueft' }, 'ungeprüft') : null,
           bildnachweis(b, !verdeckt)));
       if (bilder.length > 1) {
         const naechstes = new Image();

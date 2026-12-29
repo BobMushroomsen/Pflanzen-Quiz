@@ -19,4 +19,4 @@ Pflanze ergänzen: Eintrag in `daten/pflanzen.js` anlegen und unter derselben `i
 
 ## Bilder
 
-Alle Fotos werden direkt von Wikimedia Commons und iNaturalist geladen und stehen unter CC0, CC BY oder CC BY-SA. Urheber und Lizenz stehen unter jedem Bild.
+Alle Fotos werden direkt von Wikimedia Commons und iNaturalist geladen und stehen unter CC0, CC BY oder CC BY-SA. Urheber und Lizenz stehen unter jedem Bild. Bilder mit `ungeprueft: true` hat noch niemand angesehen. Die App kennzeichnet sie, bis das Feld entfernt wird.

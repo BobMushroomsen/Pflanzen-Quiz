@@ -62,6 +62,7 @@ progress { flex: 1; height: .5rem; accent-color: var(--akzent); }
 .zurueck { left: .5rem; } .vor { right: .5rem; }
 .unterschrift { padding: .75rem 1rem; }
 .teil { font-weight: 600; }
+.ungeprueft { margin-left: .5rem; padding: .1rem .5rem; border-radius: 1rem; background: var(--warn); font-size: .8rem; }
 .nachweis { margin: .15rem 0 0; color: var(--leise); font-size: .8rem; overflow-wrap: anywhere; }
 .nachweis a { color: inherit; }
 .leer { padding: 3rem 1.5rem; text-align: center; color: var(--leise); }
