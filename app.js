@@ -199,9 +199,11 @@
     const zeile = (name, ...wert) => el('div', {}, el('dt', {}, name), el('dd', {}, ...wert));
     const lat = (t) => el('i', { lang: 'la' }, t);
     const warnung = p.warnung ?? { ja: 'Giftig.', schwach: 'Schwach giftig.' }[p.giftig];
-    return el('div', { class: 'steckbrief' },
+    // Der Name steht direkt in der Karte, damit er beim Scrollen bis zu ihrem Ende oben bleibt.
+    return [el('div', { class: 'namenskopf' },
       el('h2', {}, p.de),
-      el('p', { class: 'latein', lang: 'la' }, p.lat),
+      el('p', { class: 'latein', lang: 'la' }, p.lat)),
+    el('div', { class: 'steckbrief' },
       p.auch ? el('p', { class: 'auch' }, `Auch: ${p.auch}`) : null,
       el('dl', {},
         zeile('Familie', `${p.familieDe} (`, lat(p.familieLat), ')'),
@@ -215,7 +217,7 @@
         zeile('Schwierigkeit', `${p.stufe} (${GRADE[p.stufe - 1][1]})`)),
       warnung ? el('p', { class: 'warnung' }, el('strong', {}, 'Achtung: '), warnung) : null,
       p.essbar ? el('p', { class: 'hinweis' }, 'Angaben zu Essbarkeit und Unterschieden sind nicht vollständig geprüft. Nicht zum Sammeln verwenden.') : null,
-      el('p', { class: 'quelle' }, extern(p.quelle, 'Mehr auf Wikipedia')));
+      el('p', { class: 'quelle' }, extern(p.quelle, 'Mehr auf Wikipedia')))];
   }
 
   // ---------- Lernrunde ----------
@@ -238,7 +240,7 @@
     const umdrehen = () => {
       if (offen) return;
       offen = true;
-      flaeche.replaceChildren(steckbrief(p), el('details', {}, el('summary', {}, 'Bilder noch einmal ansehen'), bilderschau(p, false).knoten));
+      flaeche.replaceChildren(...steckbrief(p), el('details', { class: 'nochmal' }, el('summary', {}, 'Bilder noch einmal ansehen'), bilderschau(p, false).knoten));
       flaeche.classList.add('rueckseite');
       leiste.replaceChildren(
         el('button', { class: 'nein', type: 'button', onclick: () => werten(false) }, 'Nicht gewusst'),
@@ -330,7 +332,7 @@
   }
   function einzeln(p) {
     zeigen(el('section', { class: 'lernen' },
-      el('article', { class: 'karte' }, bilderschau(p, false).knoten, steckbrief(p)),
+      el('article', { class: 'karte' }, bilderschau(p, false).knoten, ...steckbrief(p)),
       el('div', { class: 'leiste' }, el('button', { class: 'leise', type: 'button', onclick: uebersicht }, 'Zurück zur Übersicht'))));
   }
 
