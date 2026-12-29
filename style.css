@@ -46,7 +46,7 @@ legend { color: var(--leise); padding: 0; margin-bottom: .5rem; }
 .leiste .leise { background: var(--blatt); color: var(--akzent); border-color: var(--akzent); }
 .leiste { display: flex; gap: .75rem; margin-top: 1rem; }
 .leiste button { flex: 1; }
-.lernen > .leiste { position: sticky; bottom: 0; background: var(--grund); padding: .75rem 0 max(.75rem, env(safe-area-inset-bottom)); margin: 0; z-index: 1; }
+.lernen > .leiste, .ergebnis > .leiste { position: sticky; bottom: 0; background: var(--grund); padding: .75rem 0 max(.75rem, env(safe-area-inset-bottom)); margin: 0; z-index: 1; }
 .fortschritt { display: flex; align-items: center; gap: .75rem; color: var(--leise); font-size: .9rem; margin-bottom: .75rem; }
 progress { flex: 1; height: .5rem; accent-color: var(--akzent); }
 .karte { background: var(--blatt); border: 1px solid var(--linie); border-radius: .75rem; overflow: clip; touch-action: pan-y; }

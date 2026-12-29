@@ -223,7 +223,7 @@
   // ---------- Lernrunde ----------
   function neu(pflanzen) {
     const ids = neueRunde(pflanzen, stand, laenge);
-    runde = { offen: ids, gesamt: ids.length, verfehlt: [] };
+    runde = { alle: ids, offen: ids, gesamt: ids.length, verfehlt: [] };
     karte();
   }
 
@@ -308,13 +308,15 @@
 
   function ergebnis() {
     const verfehlt = runde.verfehlt.map((id) => NACH_ID.get(id));
-    const richtig = runde.gesamt - verfehlt.length;
+    const gewusst = runde.alle.filter((id) => !runde.verfehlt.includes(id)).map((id) => NACH_ID.get(id));
     zeigen(el('section', { class: 'ergebnis' },
-      el('h1', {}, `${richtig} von ${runde.gesamt} auf Anhieb gewusst`),
-      verfehlt.length ? el('h2', {}, 'Diese Pflanzen noch üben') : null,
+      el('h1', {}, `${gewusst.length} von ${runde.gesamt} auf Anhieb gewusst`),
+      verfehlt.length ? el('h2', {}, `Noch üben (${verfehlt.length})`) : null,
       verfehlt.length ? liste(verfehlt) : null,
+      gewusst.length ? el('h2', {}, `Gewusst (${gewusst.length})`) : null,
+      gewusst.length ? liste(gewusst) : null,
       el('div', { class: 'leiste' },
-        verfehlt.length ? el('button', { class: 'leise', type: 'button', onclick: () => neu(verfehlt) }, 'Nur diese wiederholen') : null,
+        verfehlt.length ? el('button', { class: 'leise', type: 'button', onclick: () => neu(verfehlt) }, 'Nicht gewusste wiederholen') : null,
         el('button', { class: 'haupt', type: 'button', onclick: () => neu(gewaehlt()) }, 'Nächste Runde'))));
   }
 
