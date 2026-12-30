@@ -23,6 +23,7 @@ a, .link { color: var(--akzent); }
 .g-eudi { --g: var(--eudi); } .g-rosid { --g: var(--rosid); } .g-nelke { --g: var(--nelke); } .g-aster { --g: var(--aster); } .g-wurzel { --g: var(--wurzel); }
 
 header { display: flex; align-items: center; gap: 16px; background: var(--kopf); color: #fff; padding: 8px max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left)); position: relative; z-index: 5; }
+#zurApp { color: #fff; } .imfenster #zurApp { display: none; }
 h1 { font-size: 1.1rem; margin: 0; white-space: nowrap; }
 .suche { position: relative; flex: 1; max-width: 520px; margin-left: auto; }
 #suche { width: 100%; height: 44px; border: 0; border-radius: 8px; padding: 0 14px; background: #fff; color: #14211b; }

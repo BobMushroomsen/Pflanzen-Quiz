@@ -206,8 +206,8 @@ const klein = u => u.replace(/\/\d+px-/, '/250px-').replace(/\/large\.(\w+)$/, '
 const mittel = u => u.replace(/\/large\.(\w+)$/, '/medium.$1');
 const nachweis = b => `Foto: ${esc(b.urheber)}, <a href="${esc(b.lizenzUrl)}" target="_blank" rel="noopener">${esc(b.lizenz)}</a>, <a href="${esc(b.seite)}" target="_blank" rel="noopener">Quelle</a>${b.ungeprueft ? ', ungeprüft' : ''}`;
 const bildVon = (id, teil) => { const b = BILDER[id] || []; for (const t of [].concat(teil)) { const x = b.find(b => b.teil === t && !b.ungeprueft) || b.find(b => b.teil === t); if (x) return x; } return b[0]; };
-const foto = (b, alt, marke, gross) => `<figure class="foto"><button class="bildknopf" data-gross="${esc(b.url)}" data-alt="${esc(alt)}" aria-label="${esc(alt)} vergrößern"><img loading="lazy" src="${esc(gross ? mittel(b.url) : klein(b.url))}" data-ersatz="${esc(b.url)}" alt="${esc(alt)}">${marke ? `<span class="marke">${esc(marke)}</span>` : ''}</button><figcaption>${nachweis(b)}</figcaption></figure>`;
-const zeichnung = (a, name) => `<figure class="foto tafelbild"><button class="bildknopf" data-gross="${esc(a.z[0])}" data-alt="Zeichnung ${esc(name)}" aria-label="Zeichnung vergrößern"><img loading="lazy" src="${esc(a.z[0])}" width="${a.z[2]}" height="${a.z[3]}" alt="Historische botanische Zeichnung: ${esc(name)}"></button><figcaption>${esc(name)}. Historische Bildtafel, gemeinfrei, <a href="${esc(a.z[1])}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
+const foto = (b, alt, marke, gross) => `<figure class="foto"><button class="bildknopf" data-gross="${esc(b.url)}" data-alt="${esc(alt)}" aria-label="${esc(alt)} vergrößern"><img loading="lazy" crossorigin="anonymous" src="${esc(gross ? mittel(b.url) : klein(b.url))}" data-ersatz="${esc(b.url)}" alt="${esc(alt)}">${marke ? `<span class="marke">${esc(marke)}</span>` : ''}</button><figcaption>${nachweis(b)}</figcaption></figure>`;
+const zeichnung = (a, name) => `<figure class="foto tafelbild"><button class="bildknopf" data-gross="${esc(a.z[0])}" data-alt="Zeichnung ${esc(name)}" aria-label="Zeichnung vergrößern"><img loading="lazy" crossorigin="anonymous" src="${esc(a.z[0])}" width="${a.z[2]}" height="${a.z[3]}" alt="Historische botanische Zeichnung: ${esc(name)}"></button><figcaption>${esc(name)}. Historische Bildtafel, gemeinfrei, <a href="${esc(a.z[1])}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>`;
 
 // ---------- Tafel ----------
 const zeile = (t, w) => w ? `<dt>${t}</dt><dd>${w}</dd>` : '';
@@ -237,7 +237,7 @@ function karten(n, q) {
   q = norm(q);
   const l = n.arten.filter(a => passt.has(a) && (!q || a.such.includes(q)));
   const aus = n.arten.length - n.arten.filter(a => passt.has(a)).length;
-  return (l.map(a => { const b = bildVon(a.id, ['bluete', 'ansicht', 'ganz']); return `<button class="karte" data-i="${a.i}"><img loading="lazy" src="${esc(klein(b.url))}" data-ersatz="${esc(b.url)}" alt=""><span><b>${esc(a.d)}</b><i>${esc(a.n)}</i><small>${esc(b.urheber)}, ${esc(b.lizenz)}</small></span></button>`; }).join('') || '<p>Keine Pflanze gefunden.</p>') +
+  return (l.map(a => { const b = bildVon(a.id, ['bluete', 'ansicht', 'ganz']); return `<button class="karte" data-i="${a.i}"><img loading="lazy" crossorigin="anonymous" src="${esc(klein(b.url))}" data-ersatz="${esc(b.url)}" alt=""><span><b>${esc(a.d)}</b><i>${esc(a.n)}</i><small>${esc(b.urheber)}, ${esc(b.lizenz)}</small></span></button>`; }).join('') || '<p>Keine Pflanze gefunden.</p>') +
     (aus ? `<p class="hinweis">${aus} weitere Pflanzen sind durch den Filter ausgeblendet.</p>` : '');
 }
 function tafel(n) {
@@ -386,7 +386,7 @@ $('tafel').addEventListener('keydown', e => { if (e.target.role === 'tab' || e.t
 $('tafel').addEventListener('input', e => { if (e.target.id === 'galerie-suche') $('galerie').innerHTML = karten(wahl, e.target.value); });
 document.addEventListener('error', e => { if (e.target.tagName === 'IMG') { const z = e.target.dataset.ersatz; if (z) { delete e.target.dataset.ersatz; if (z !== e.target.src) { e.target.src = z; return; } } e.target.closest('.foto,.karte,#lupe')?.classList.add('fehlt'); } }, true);
 let lupeVon;
-function lupe(g) { lupeVon = g; const l = $('lupe'); l.className = ''; l.hidden = false; l.innerHTML = `<button aria-label="Bild schließen">×</button><img src="${esc(g.dataset.gross)}" alt="${esc(g.dataset.alt)}"><p>${esc(g.dataset.alt)}</p><div class="nachweis">${g.parentNode.querySelector('figcaption').innerHTML}</div>`; l.firstChild.focus(); }
+function lupe(g) { lupeVon = g; const l = $('lupe'); l.className = ''; l.hidden = false; l.innerHTML = `<button aria-label="Bild schließen">×</button><img crossorigin="anonymous" src="${esc(g.dataset.gross)}" alt="${esc(g.dataset.alt)}"><p>${esc(g.dataset.alt)}</p><div class="nachweis">${g.parentNode.querySelector('figcaption').innerHTML}</div>`; l.firstChild.focus(); }
 const lupeZu = () => { $('lupe').hidden = true; lupeVon?.focus(); };
 $('lupe').addEventListener('click', e => { if (!e.target.closest('a')) lupeZu(); });
 $('lupe').addEventListener('keydown', e => { if (e.key === 'Escape') lupeZu(); if (e.key === 'Tab') { const f = [...$('lupe').querySelectorAll('button,a')], i = f.indexOf(document.activeElement); e.preventDefault(); f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
@@ -422,5 +422,6 @@ $('legende').innerHTML = Object.entries(GNAME).map(([g, t]) => { const n = ALLE.
 function ausHash() { const n = NACH.get(decodeURIComponent(location.hash.slice(1))); if (n && n !== wahl) { waehle(n, { hash: false }); return true; } }
 addEventListener('hashchange', ausHash);
 let bw = 0; new ResizeObserver(() => { const w = $('buehne').clientWidth; if (bw && Math.abs(w - bw) > 1) { zeichnen(); if (wahl) insBild(wahl); } bw = w; }).observe($('buehne'));
+if (window.parent !== window) document.body.classList.add('imfenster');
 filterbild(); filtern(); pfad(); zeichnen(); start(); ausHash();
 }
