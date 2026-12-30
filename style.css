@@ -83,4 +83,18 @@ summary { padding: .8rem 1.25rem; cursor: pointer; color: var(--akzent); }
 .liste { list-style: none; margin: 0; padding: 0; }
 .liste button { width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; text-align: left; background: var(--blatt); color: var(--text); border: 1px solid var(--linie); padding: .7rem 1rem; margin-bottom: .4rem; }
 .liste i { color: var(--leise); font-family: Georgia, serif; }
+.quelle { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.25rem; }
+.quelle .textknopf { margin: 0; min-height: 2.75rem; }
+[hidden] { display: none !important; }
+body { --reiter: 0px; }
+.mitreiter { --reiter: calc(3.5rem + env(safe-area-inset-bottom)); }
+.mitreiter main { padding-bottom: var(--reiter); }
+.mitreiter .startleiste { bottom: var(--reiter); padding-bottom: .5rem; }
+.mitbaum { overflow: hidden; }
+#reiter { position: fixed; inset: auto 0 0; z-index: 11; height: var(--reiter); padding-bottom: env(safe-area-inset-bottom); display: flex; justify-content: center; background: var(--blatt); border-top: 1px solid var(--linie); }
+#reiter button { flex: 1; max-width: 21rem; border: 0; border-top: 3px solid transparent; border-radius: 0; background: none; color: var(--leise); font-weight: 600; }
+#reiter button:focus-visible { outline-offset: -4px; }
+#reiter [aria-current="true"] { color: var(--akzent); border-color: var(--akzent); }
+#baumfenster { position: fixed; inset: 0 0 var(--reiter); z-index: 10; background: var(--grund); }
+#baumfenster iframe { display: block; width: 100%; height: 100%; border: 0; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

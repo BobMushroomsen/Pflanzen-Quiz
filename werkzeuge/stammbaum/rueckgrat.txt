@@ -1,0 +1,150 @@
+clade|Embryophyta|Landpflanzen
+ clade|Bryophyta s. l.|Moose im weiten Sinn
+  phylum|Anthocerotophyta|Hornmoose|@
+  clade|Setaphyta|Leber- und Laubmoose
+   phylum|Marchantiophyta|Lebermoose|@
+   phylum|Bryophyta|Laubmoose|@
+ phylum|Tracheophyta|Gefäßpflanzen
+  class|Lycopodiopsida|Bärlapppflanzen
+   order|Lycopodiales|Bärlappartige|Lycopodiaceae
+   clade|Isoetales + Selaginellales|Ligula-Bärlappe
+    order|Isoetales|Brachsenkrautartige|Isoetaceae
+    order|Selaginellales|Moosfarnartige|Selaginellaceae
+  clade|Euphyllophyta|Farne und Samenpflanzen
+   class|Polypodiopsida|Farne im weiten Sinn
+    order|Equisetales|Schachtelhalmartige|Equisetaceae
+    clade|Ophioglossidae|Natternzungen und Gabelblattfarne
+     order|Psilotales|Gabelblattartige|Psilotaceae
+     order|Ophioglossales|Natternzungenartige|Ophioglossaceae
+    order|Marattiales|Marattiaartige|Marattiaceae
+    clade|Polypodiidae|Leptosporangiate Farne
+     order|Osmundales|Königsfarnartige|Osmundaceae
+     order|Hymenophyllales|Hautfarnartige|Hymenophyllaceae
+     order|Gleicheniales|Gleicheniaartige|Dipteridaceae Gleicheniaceae Matoniaceae
+     order|Schizaeales|Spaltfarnartige|Anemiaceae Lygodiaceae Schizaeaceae
+     order|Salviniales|Schwimmfarnartige|Marsileaceae Salviniaceae
+     order|Cyatheales|Baumfarnartige|Cibotiaceae Culcitaceae Cyatheaceae Dicksoniaceae Loxsomataceae Metaxyaceae Plagiogyriaceae Thyrsopteridaceae
+     order|Polypodiales|Tüpfelfarnartige|Aspleniaceae Athyriaceae Blechnaceae Cystodiaceae Cystopteridaceae Davalliaceae Dennstaedtiaceae Desmophlebiaceae Didymochlaenaceae Diplaziopsidaceae Dryopteridaceae Hemidictyaceae Hypodematiaceae Lindsaeaceae Lomariopsidaceae Lonchitidaceae Nephrolepidaceae Oleandraceae Onocleaceae Polypodiaceae Pteridaceae Rhachidosoraceae Saccolomataceae Tectariaceae Thelypteridaceae Woodsiaceae
+   clade|Spermatophyta|Samenpflanzen
+    clade|Acrogymnospermae|Nacktsamer (heute lebende)
+     clade|Cycadales + Ginkgoales|Palmfarne und Ginkgo
+      class|Cycadopsida|Palmfarne
+       order|Cycadales|Palmfarnartige|Cycadaceae Zamiaceae
+      class|Ginkgoopsida|Ginkgopflanzen
+       order|Ginkgoales|Ginkgoartige|Ginkgoaceae
+     class|Pinopsida|Nadelhölzer
+      order|Pinales|Kiefernartige|Pinaceae
+      clade|Cupressophyta|Zypressenverwandtschaft
+       order|Araucariales|Araukarienartige|Araucariaceae Podocarpaceae
+       order|Cupressales|Zypressenartige|Cupressaceae Sciadopityaceae Taxaceae
+     class|Gnetopsida|Gnetumpflanzen
+      order|Ephedrales|Meerträubelartige|Ephedraceae
+      clade|Gnetales + Welwitschiales|Gnetum und Welwitschie
+       order|Gnetales|Gnetumartige|Gnetaceae
+       order|Welwitschiales|Welwitschienartige|Welwitschiaceae
+    class|Magnoliopsida|Bedecktsamer
+     order|Amborellales|Amborellaartige|Amborellaceae
+     clade|Nymphaeales + übrige|Übrige Bedecktsamer
+      order|Nymphaeales|Seerosenartige|Cabombaceae Hydatellaceae Nymphaeaceae
+      clade|Austrobaileyales + Mesangiospermae|Austrobaileyales und Mesangiospermen
+       order|Austrobaileyales|Austrobaileyaartige|Austrobaileyaceae Schisandraceae Trimeniaceae
+       clade|Mesangiospermae|Mesangiospermen
+        order|Chloranthales|Chloranthusartige|Chloranthaceae
+        clade|Magnoliidae|Magnoliiden
+         clade|Laurales + Magnoliales|Lorbeer- und Magnolienverwandtschaft
+          order|Laurales|Lorbeerartige|Atherospermataceae Calycanthaceae Gomortegaceae Hernandiaceae Lauraceae Monimiaceae Siparunaceae
+          order|Magnoliales|Magnolienartige|Annonaceae Degeneriaceae Eupomatiaceae Himantandraceae Magnoliaceae Myristicaceae
+         clade|Canellales + Piperales|Kaneel- und Pfefferverwandtschaft
+          order|Canellales|Kaneelartige|Canellaceae Winteraceae
+          order|Piperales|Pfefferartige|Aristolochiaceae Piperaceae Saururaceae
+        clade|Monokotyledonen|Einkeimblättrige
+         order|Acorales|Kalmusartige|Acoraceae
+         clade|Alismatales + übrige Monokotyledonen|Übrige Einkeimblättrige
+          order|Alismatales|Froschlöffelartige|Alismataceae Aponogetonaceae Araceae Butomaceae Cymodoceaceae Hydrocharitaceae Juncaginaceae Maundiaceae Posidoniaceae Potamogetonaceae Ruppiaceae Scheuchzeriaceae Tofieldiaceae Zosteraceae
+          clade|Petrosaviales + übrige Monokotyledonen|Petrosaviales und Schwestergruppe
+           order|Petrosaviales|Petrosaviaartige|Petrosaviaceae
+           clade|Dioscoreales + Pandanales|Yams- und Schraubenbaumverwandtschaft
+            order|Dioscoreales|Yamswurzelartige|Burmanniaceae Dioscoreaceae Nartheciaceae
+            order|Pandanales|Schraubenbaumartige|Cyclanthaceae Pandanaceae Stemonaceae Triuridaceae Velloziaceae
+           clade|Liliales + Asparagales + Commeliniden|Lilien-, Spargel- und Commelinidenverwandtschaft
+            order|Liliales|Lilienartige|Alstroemeriaceae Campynemataceae Colchicaceae Corsiaceae Liliaceae Melanthiaceae Petermanniaceae Philesiaceae Ripogonaceae Smilacaceae
+            clade|Asparagales + Commeliniden|Spargelartige und Commeliniden
+             order|Asparagales|Spargelartige|Amaryllidaceae Asparagaceae Asphodelaceae Asteliaceae Blandfordiaceae Boryaceae Doryanthaceae Hypoxidaceae Iridaceae Ixioliriaceae Lanariaceae Orchidaceae Tecophilaeaceae Xeronemataceae
+             clade|Commelinidae|Commeliniden
+              order|Arecales|Palmenartige|Arecaceae Dasypogonaceae
+              order|Poales|Süßgrasartige|Bromeliaceae Cyperaceae Ecdeiocoleaceae Eriocaulaceae Flagellariaceae Joinvilleaceae Juncaceae Mayacaceae Poaceae Rapateaceae Restionaceae Thurniaceae Typhaceae Xyridaceae
+              clade|Commelinales + Zingiberales|Commelinen- und Ingwerverwandtschaft
+               order|Commelinales|Commelinaartige|Commelinaceae Haemodoraceae Hanguanaceae Philydraceae Pontederiaceae
+               order|Zingiberales|Ingwerartige|Cannaceae Costaceae Heliconiaceae Lowiaceae Marantaceae Musaceae Strelitziaceae Zingiberaceae
+        clade|Ceratophyllales + Eudikotyledonen|Hornblatt und Eudikotyledonen
+         order|Ceratophyllales|Hornblattartige|Ceratophyllaceae
+         clade|Eudikotyledonen|Eudikotyledonen
+          order|Ranunculales|Hahnenfußartige|Berberidaceae Circaeasteraceae Eupteleaceae Lardizabalaceae Menispermaceae Papaveraceae Ranunculaceae
+          clade|Proteales + übrige Eudikotyledonen|Übrige Eudikotyledonen
+           order|Proteales|Silberbaumartige|Nelumbonaceae Platanaceae Proteaceae Sabiaceae
+           clade|Trochodendrales + übrige|Trochodendrales und Schwestergruppe
+            order|Trochodendrales|Radbaumartige|Trochodendraceae
+            clade|Buxales + Kerneudikotyledonen|Buchsbaumartige und Kerneudikotyledonen
+             order|Buxales|Buchsbaumartige|Buxaceae
+             clade|Kerneudikotyledonen|Kerneudikotyledonen
+              order|Gunnerales|Gunneraartige|Gunneraceae Myrothamnaceae
+              clade|Pentapetalae|Pentapetalae
+               order|Dilleniales|Rosenapfelartige|Dilleniaceae
+               clade|Superrosidae|Superrosiden
+                order|Saxifragales|Steinbrechartige|Altingiaceae Aphanopetalaceae Cercidiphyllaceae Crassulaceae Cynomoriaceae Daphniphyllaceae Grossulariaceae Haloragaceae Hamamelidaceae Iteaceae Paeoniaceae Penthoraceae Peridiscaceae Saxifragaceae Tetracarpaeaceae
+                clade|Rosidae|Rosiden
+                 order|Vitales|Weinrebenartige|Vitaceae
+                 clade|Fabidae|Fabiden (Eurosiden I)
+                  order|Zygophyllales|Jochblattartige|Krameriaceae Zygophyllaceae
+                  clade|COM-Klade|Celastrales, Oxalidales, Malpighiales
+                   order|Celastrales|Spindelbaumartige|Celastraceae Lepidobotryaceae
+                   order|Oxalidales|Sauerkleeartige|Brunelliaceae Cephalotaceae Connaraceae Cunoniaceae Elaeocarpaceae Huaceae Oxalidaceae
+                   order|Malpighiales|Malpighienartige|Achariaceae Balanopaceae Bonnetiaceae Calophyllaceae Caryocaraceae Centroplacaceae Chrysobalanaceae Clusiaceae Ctenolophonaceae Dichapetalaceae Elatinaceae Erythroxylaceae Euphorbiaceae Euphroniaceae Goupiaceae Humiriaceae Hypericaceae Irvingiaceae Ixonanthaceae Lacistemataceae Linaceae Lophopyxidaceae Malpighiaceae Ochnaceae Pandaceae Passifloraceae Peraceae Phyllanthaceae Picrodendraceae Podostemaceae Putranjivaceae Rafflesiaceae Rhizophoraceae Salicaceae Trigoniaceae Violaceae
+                  clade|Stickstofffixierende Klade|Verwandtschaft der Stickstofffixierer
+                   order|Fabales|Schmetterlingsblütenartige|Fabaceae Polygalaceae Quillajaceae Surianaceae
+                   order|Rosales|Rosenartige|Barbeyaceae Cannabaceae Dirachmaceae Elaeagnaceae Moraceae Rhamnaceae Rosaceae Ulmaceae Urticaceae
+                   clade|Fagales + Cucurbitales|Buchen- und Kürbisverwandtschaft
+                    order|Fagales|Buchenartige|Betulaceae Casuarinaceae Fagaceae Juglandaceae Myricaceae Nothofagaceae Ticodendraceae
+                    order|Cucurbitales|Kürbisartige|Anisophylleaceae Apodanthaceae Begoniaceae Coriariaceae Corynocarpaceae Cucurbitaceae Datiscaceae Tetramelaceae
+                 clade|Malvidae|Malviden (Eurosiden II)
+                  clade|Geraniales + Myrtales|Storchschnabel- und Myrtenverwandtschaft
+                   order|Geraniales|Storchschnabelartige|Francoaceae Geraniaceae
+                   order|Myrtales|Myrtenartige|Alzateaceae Combretaceae Crypteroniaceae Lythraceae Melastomataceae Myrtaceae Onagraceae Penaeaceae Vochysiaceae
+                  order|Crossosomatales|Crossosomaartige|Aphloiaceae Crossosomataceae Geissolomataceae Guamatelaceae Stachyuraceae Staphyleaceae Strasburgeriaceae
+                  order|Picramniales|Picramniaartige|Picramniaceae
+                  clade|Sapindales + Huerteales + Malvales + Brassicales|Seifenbaum-, Malven- und Kreuzblütlerverwandtschaft
+                   order|Sapindales|Seifenbaumartige|Anacardiaceae Biebersteiniaceae Burseraceae Kirkiaceae Meliaceae Nitrariaceae Rutaceae Sapindaceae Simaroubaceae
+                   clade|Huerteales + Malvales + Brassicales|Huerteales, Malven- und Kreuzblütlerartige
+                    order|Huerteales|Huerteaartige|Dipentodontaceae Gerrardinaceae Petenaeaceae Tapisciaceae
+                    clade|Malvales + Brassicales|Malven- und Kreuzblütlerartige
+                     order|Malvales|Malvenartige|Bixaceae Cistaceae Cytinaceae Dipterocarpaceae Malvaceae Muntingiaceae Neuradaceae Sarcolaenaceae Sphaerosepalaceae Thymelaeaceae
+                     order|Brassicales|Kreuzblütlerartige|Akaniaceae Bataceae Brassicaceae Capparaceae Caricaceae Cleomaceae Emblingiaceae Gyrostemonaceae Koeberliniaceae Limnanthaceae Moringaceae Pentadiplandraceae Resedaceae Salvadoraceae Setchellanthaceae Tovariaceae Tropaeolaceae
+               clade|Superasteridae|Superasteriden
+                order|Berberidopsidales|Berberidopsisartige|Aextoxicaceae Berberidopsidaceae
+                order|Santalales|Sandelholzartige|Balanophoraceae Loranthaceae Misodendraceae Olacaceae Opiliaceae Santalaceae Schoepfiaceae
+                order|Caryophyllales|Nelkenartige|Achatocarpaceae Aizoaceae Amaranthaceae Anacampserotaceae Ancistrocladaceae Asteropeiaceae Barbeuiaceae Basellaceae Cactaceae Caryophyllaceae Didiereaceae Dioncophyllaceae Droseraceae Drosophyllaceae Frankeniaceae Gisekiaceae Halophytaceae Kewaceae Limeaceae Lophiocarpaceae Macarthuriaceae Microteaceae Molluginaceae Montiaceae Nepenthaceae Nyctaginaceae Petiveriaceae Physenaceae Phytolaccaceae Plumbaginaceae Polygonaceae Portulacaceae Rhabdodendraceae Sarcobataceae Simmondsiaceae Stegnospermataceae Talinaceae Tamaricaceae
+                clade|Asteridae|Asteriden
+                 order|Cornales|Hartriegelartige|Cornaceae Curtisiaceae Grubbiaceae Hydrangeaceae Hydrostachyaceae Loasaceae Nyssaceae
+                 clade|Ericales + Euasteriden|Heidekrautartige und Euasteriden
+                  order|Ericales|Heidekrautartige|Actinidiaceae Balsaminaceae Clethraceae Cyrillaceae Diapensiaceae Ebenaceae Ericaceae Fouquieriaceae Lecythidaceae Marcgraviaceae Mitrastemonaceae Pentaphylacaceae Polemoniaceae Primulaceae Roridulaceae Sapotaceae Sarraceniaceae Sladeniaceae Styracaceae Symplocaceae Tetrameristaceae Theaceae
+                  clade|Euasteriden|Euasteriden
+                   clade|Lamiidae|Lamiiden (Euasteriden I)
+                    order|Icacinales|Icacinaartige|Icacinaceae Oncothecaceae
+                    order|Metteniusales|Metteniusaartige|Metteniusaceae
+                    order|Garryales|Becherkätzchenartige|Eucommiaceae Garryaceae
+                    clade|Kernlamiiden|Kernlamiiden
+                     order|Gentianales|Enzianartige|Apocynaceae Gelsemiaceae Gentianaceae Loganiaceae Rubiaceae
+                     order|Boraginales|Raublattartige|Boraginaceae
+                     order|Vahliales|Vahliaartige|Vahliaceae
+                     order|Solanales|Nachtschattenartige|Convolvulaceae Hydroleaceae Montiniaceae Solanaceae Sphenocleaceae
+                     order|Lamiales|Lippenblütlerartige|Acanthaceae Bignoniaceae Byblidaceae Calceolariaceae Carlemanniaceae Gesneriaceae Lamiaceae Lentibulariaceae Linderniaceae Martyniaceae Mazaceae Oleaceae Orobanchaceae Paulowniaceae Pedaliaceae Phrymaceae Plantaginaceae Plocospermataceae Schlegeliaceae Scrophulariaceae Stilbaceae Tetrachondraceae Thomandersiaceae Verbenaceae
+                   clade|Campanulidae|Campanuliden (Euasteriden II)
+                    order|Aquifoliales|Stechpalmenartige|Aquifoliaceae Cardiopteridaceae Helwingiaceae Phyllonomaceae Stemonuraceae
+                    clade|Kerncampanuliden|Kerncampanuliden
+                     order|Asterales|Asternartige|Alseuosmiaceae Argophyllaceae Asteraceae Calyceraceae Campanulaceae Goodeniaceae Menyanthaceae Pentaphragmataceae Phellinaceae Rousseaceae Stylidiaceae
+                     order|Escalloniales|Escalloniaartige|Escalloniaceae
+                     order|Bruniales|Bruniaartige|Bruniaceae Columelliaceae
+                     order|Apiales|Doldenblütlerartige|Apiaceae Araliaceae Griseliniaceae Myodocarpaceae Pennantiaceae Pittosporaceae Torricelliaceae
+                     clade|Dipsacales + Paracryphiales|Karden- und Paracryphiaverwandtschaft
+                      order|Dipsacales|Kardenartige|Adoxaceae Caprifoliaceae
+                      order|Paracryphiales|Paracryphiaartige|Paracryphiaceae

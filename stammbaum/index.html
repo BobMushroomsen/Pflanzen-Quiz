@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Stammbaum der Pflanzen</title>
+<meta name="description" content="Interaktiver Stammbaum mit 360 Pflanzen nach APG IV">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header>
+  <a id="zurApp" href="../index.html">Lernen</a>
+  <h1>Stammbaum der Pflanzen</h1>
+  <div class="suche">
+    <input id="suche" type="search" placeholder="Pflanze oder Familie suchen" aria-label="Deutsch oder wissenschaftlich suchen" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="treffer">
+    <ul id="treffer" role="listbox" hidden></ul>
+  </div>
+  <button id="filterknopf" aria-expanded="false" aria-controls="filter">Filter</button>
+</header>
+<div id="filter" role="group" aria-label="Pflanzen filtern"></div>
+<nav id="pfad" aria-label="Taxonomischer Pfad"></nav>
+<main>
+  <section id="buehne" aria-label="Stammbaum">
+    <svg id="baum" role="tree" aria-label="Stammbaum, mit Pfeiltasten bedienbar"><g id="welt"><g id="aeste"></g><g id="knoten"></g></g></svg>
+    <div id="spalten" aria-hidden="true"></div>
+    <div id="legende"></div>
+    <div class="werkzeug">
+      <button data-w="plus" aria-label="Vergrößern">+</button>
+      <button data-w="minus" aria-label="Verkleinern">−</button>
+      <button data-w="ganz">Alles zeigen</button>
+      <button data-w="auf" id="aufknopf">Familien öffnen</button>
+    </div>
+    <p id="leer" hidden>Keine Pflanze passt zu dieser Filterkombination. <button data-w="filterweg">Filter löschen</button></p>
+  </section>
+  <aside id="tafel" aria-label="Informationen" tabindex="-1" hidden></aside>
+</main>
+<div id="lupe" role="dialog" aria-modal="true" aria-label="Bild" hidden></div>
+<script src="../daten/pflanzen.js"></script>
+<script src="../daten/bilder.js"></script>
+<script src="daten.js"></script>
+<script src="bluete.js"></script>
+<script src="baum.js"></script>
+</body>
+</html>

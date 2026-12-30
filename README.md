@@ -20,3 +20,7 @@ Pflanze ergänzen: Eintrag in `daten/pflanzen.js` anlegen und unter derselben `i
 ## Bilder
 
 Alle Fotos werden direkt von Wikimedia Commons und iNaturalist geladen und stehen unter CC0, CC BY oder CC BY-SA. Urheber und Lizenz stehen unter jedem Bild. Bilder mit `ungeprueft: true` hat noch niemand angesehen. Die App kennzeichnet sie, bis das Feld entfernt wird.
+
+## Stammbaum
+
+`stammbaum/index.html` zeigt die Verwandtschaft der 360 Pflanzen als zoombaren Stammbaum. Er liest `daten/pflanzen.js` und `daten/bilder.js` mit und öffnet sich in der Lern-App über den Reiter „Stammbaum“ auf der Startseite und über „Im Stammbaum zeigen“ in jedem Steckbrief. Quellen: APG IV, PPG I, iNaturalist, Wikidata, Wikimedia Commons und Auszüge aus der deutschen Wikipedia (CC BY-SA 4.0, je Pflanze verlinkt). Datenaufbau: `werkzeuge/stammbaum/README.md`. Einzeldatei: `node werkzeuge/stammbaum/einzeldatei.js ziel.html`

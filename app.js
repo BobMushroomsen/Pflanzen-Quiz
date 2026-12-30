@@ -47,6 +47,7 @@
   }
   function zeigen(...kinder) {
     tasten = null;
+    reiterZeigen(false);
     inhalt.replaceChildren(...kinder);
     window.scrollTo(0, 0);
     inhalt.focus({ preventScroll: true });
@@ -127,6 +128,7 @@
         el('label', { class: 'kategorie' }, pruefBox, el('span', { class: 'name' }, 'Ungeprüfte Bilder ausblenden'),
           el('span', { class: 'zahl' }, `${ungeprueft} Bilder sind noch nicht geprüft`))) : null,
       el('div', { class: 'startleiste' }, knopf, anzahl)));
+    reiterZeigen(true);
   }
 
   // ---------- Bilder ----------
@@ -217,8 +219,54 @@
         zeile('Schwierigkeit', `${p.stufe} (${GRADE[p.stufe - 1][1]})`)),
       warnung ? el('p', { class: 'warnung' }, el('strong', {}, 'Achtung: '), warnung) : null,
       p.essbar ? el('p', { class: 'hinweis' }, 'Angaben zu Essbarkeit und Unterschieden sind nicht vollständig geprüft. Nicht zum Sammeln verwenden.') : null,
-      el('p', { class: 'quelle' }, extern(p.quelle, 'Mehr auf Wikipedia')))];
+      el('p', { class: 'quelle' },
+        el('button', { class: 'textknopf', type: 'button', onclick: () => baumOeffnen(p.id) }, 'Im Stammbaum zeigen'),
+        extern(p.quelle, 'Mehr auf Wikipedia')))];
   }
+
+  // ---------- Stammbaum ----------
+  // Liegt als Fenster über der App, damit eine laufende Runde erhalten bleibt.
+  const BAUM = 'stammbaum/index.html';
+  const fenster = document.getElementById('baumfenster');
+  const reiter = document.getElementById('reiter');
+  const reiterLernen = document.getElementById('reiterLernen');
+  const reiterBaum = document.getElementById('reiterBaum');
+  let aufStart = false;
+  let vorher = null;
+
+  function reiterZeigen(start) {
+    aufStart = start;
+    const baum = !fenster.hidden;
+    reiter.hidden = !start && !baum;
+    document.body.classList.toggle('mitreiter', !reiter.hidden);
+    document.body.classList.toggle('mitbaum', baum);
+    reiterLernen.textContent = start ? 'Lernen' : 'Zurück zum Steckbrief';
+    reiterBaum.hidden = !start;
+    reiterLernen.setAttribute('aria-current', String(!baum));
+    reiterBaum.setAttribute('aria-current', String(baum));
+    for (const n of [inhalt, document.querySelector('header')]) n.inert = baum;
+  }
+  function baumOeffnen(id) {
+    if (!fenster.hidden) return;
+    vorher = document.activeElement;
+    const rahmen = el('iframe', { src: BAUM + (id ? `#${id}` : ''), title: 'Stammbaum der Pflanzen' });
+    fenster.replaceChildren(rahmen);
+    fenster.hidden = false;
+    reiterZeigen(aufStart);
+    rahmen.focus();
+    // Eigener Eintrag im Verlauf: Die Zurück-Taste des Handys schließt den Stammbaum.
+    history.pushState({ baum: true }, '');
+  }
+  function baumSchliessen() {
+    if (fenster.hidden) return;
+    fenster.hidden = true;
+    fenster.replaceChildren();
+    reiterZeigen(aufStart);
+    vorher?.focus({ preventScroll: true });
+  }
+  reiterLernen.addEventListener('click', () => { if (!fenster.hidden) history.back(); });
+  reiterBaum.addEventListener('click', () => baumOeffnen());
+  window.addEventListener('popstate', baumSchliessen);
 
   // ---------- Lernrunde ----------
   function neu(pflanzen) {
@@ -338,7 +386,7 @@
       el('div', { class: 'leiste' }, el('button', { class: 'leise', type: 'button', onclick: uebersicht }, 'Zurück zur Übersicht'))));
   }
 
-  document.addEventListener('keydown', (e) => { if (tasten && !e.altKey && !e.ctrlKey && !e.metaKey) tasten(e); });
+  document.addEventListener('keydown', (e) => { if (tasten && fenster.hidden && !e.altKey && !e.ctrlKey && !e.metaKey) tasten(e); });
   // Nur unter einer https-Adresse möglich, nicht als lokale Datei.
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
     navigator.serviceWorker.register('sw.js').catch(() => { /* App läuft auch ohne Speicher */ });

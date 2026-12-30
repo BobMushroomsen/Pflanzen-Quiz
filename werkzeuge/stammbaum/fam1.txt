@@ -1,0 +1,600 @@
+# Sapindaceae|142|1600–1900|* K5 C5 A4+4 G_(3)
+v: Vor allem Tropen und Subtropen, mit Ahornen und Rosskastanien auch in den gemäßigten Zonen der Nordhalbkugel.
+s: Wälder, Auen, Schluchten; in Städten als Straßen- und Parkbäume.
+m: Meist Bäume und Sträucher, in den Tropen auch Lianen.
+b: Gegenständig (Ahorn, Rosskastanie) oder wechselständig; gelappt, gefingert oder gefiedert.
+g: Blüten in Trauben, Rispen oder Kerzen, oft mit deutlichem Nektarring und meist 8 Staubblättern. Ahorne mit 2, Rosskastanien mit 3 Fruchtblättern.
+f: Geflügelte Spaltfrüchte (Ahorn), Kapseln (Rosskastanie), in den Tropen auch Nüsse und Früchte mit fleischigem Samenmantel.
+i: Saponine, Gerbstoffe.
+o: Frühe Nektar- und Pollenquelle, Baumarten artenreicher Laubmischwälder.
+l: Möbel- und Instrumentenholz, Ahornsirup, tropisches Obst.
+n: Litschi, Rambutan, Zuckerahorn
+z: Rosskastanie, Blasenesche, Fächerahorn
+d: Bergahorn, Spitzahorn, Feldahorn
+x: Platanen haben ähnlich gelappte, aber wechselständige Blätter und kugelige Fruchtstände.
+e: Ahorne und Rosskastanien galten früher als eigene Familien (Aceraceae, Hippocastanaceae).
+# Oleaceae|25|600|* K(4) [C(4) A2] G_(2)
+v: Fast weltweit, von gemäßigten Gebieten bis in die Tropen, mit Schwerpunkt in Asien.
+s: Wälder, Gebüsche, trockene Hänge des Mittelmeerraums, Gärten.
+m: Bäume und Sträucher, selten Kletterpflanzen.
+b: Fast immer gegenständig; einfach (Flieder, Liguster) oder gefiedert (Esche), ohne Nebenblätter.
+g: Vierzählige, verwachsene Krone mit nur 2 Staubblättern. Eschenblüten oft ohne Krone.
+f: Steinfrüchte (Olive), Beeren (Liguster), Kapseln (Flieder, Forsythie), Flügelnüsse (Esche).
+i: Iridoide wie Oleuropein, Flavonoide, Ursolsäure; in Früchten und Samen der Olive Öl.
+o: Flieder und Liguster sind Insektenpflanzen. Die Esche ist durch das Eschentriebsterben stark gefährdet.
+l: Olivenöl, zähes Eschenholz für Werkzeugstiele, Heckenpflanzen.
+n: Olivenbaum, Gemeine Esche, Echter Jasmin
+z: Flieder, Forsythie, Liguster
+d: Gemeine Esche, Gewöhnlicher Liguster
+x: Geißblattgewächse haben ebenfalls gegenständige Blätter, aber meist fünfzählige Blüten mit 4 bis 5 Staubblättern.
+e: Früh abzweigende Linie innerhalb der Lippenblütlerartigen.
+# Betulaceae|6|110–200|m: * P4 A4 ; w: * P0 G^(2)
+v: Gemäßigte Zonen der Nordhalbkugel und Gebirge der Tropen.
+s: Wälder, Moorränder, Bachufer, Hecken; Birken als Pioniere auf offenen Böden.
+m: Sommergrüne, einhäusige Bäume und Sträucher.
+b: Wechselständig, einfach, meist doppelt gesägt, mit früh abfallenden Nebenblättern.
+g: Männliche Blüten in hängenden Kätzchen, weibliche in kurzen Ähren oder Zapfen. Blütenhülle stark reduziert, bei einzelnen Gattungen fehlend.
+f: Nüsse oder Flügelnüsse, bei Erlen in verholzten Zapfen, bei der Hasel in einer Blatthülle.
+i: Gerbstoffe, Flavonoide, in der Birkenrinde Betulin.
+o: Windbestäubt. Erlen binden mit Bakterien (Frankia) Luftstickstoff, Hasel liefert früh Pollen.
+l: Haselnüsse, Bau- und Brennholz, Uferbefestigung. Pollen löst häufig Allergien aus.
+n: Gemeine Hasel, Baum-Hasel, Birke
+z: Hänge-Birke, Hainbuche als Hecke
+d: Schwarzerle, Grau-Erle, Moor-Birke
+x: Buchengewächse tragen einen Fruchtbecher um die Nuss. Ulmen haben am Grund unsymmetrische Blätter.
+e: Eng verwandt mit den Kasuarinengewächsen und den Walnussgewächsen.
+# Fagaceae|8–12|670–900|m: * P(6) A6–12 ; w: * P(6) G^(3)
+v: Gemäßigte Zonen der Nordhalbkugel bis in die Tropen Südostasiens.
+s: Bestandsbildend in Laubwäldern, auf fast allen Böden außer dauernassen.
+m: Sommer- oder immergrüne, einhäusige Bäume.
+b: Wechselständig, einfach; ganzrandig, gezähnt oder buchtig gelappt, Nebenblätter fallen früh ab.
+g: Männliche Blüten in Kätzchen oder Büscheln, weibliche zu 1 bis 3 in einer schuppigen Hülle. Zahl der Fruchtblätter meist 3, bei der Kastanie 6.
+f: Nuss, einzeln oder zu mehreren in einem Fruchtbecher (Cupula): Eichel, Buchecker, Marone.
+i: Viele Gerbstoffe (Ellagitannine).
+o: Prägen die mitteleuropäischen Laubwälder. Eichen ernähren besonders viele Insektenarten, Partner von Mykorrhizapilzen.
+l: Wichtigste Laubholzlieferanten, Kork, Maronen, früher Waldmast.
+n: Edelkastanie, Stieleiche, Rotbuche, Korkeiche
+z: Rot-Eiche, Sumpf-Eiche, Blutbuche
+d: Rotbuche, Stieleiche, Traubeneiche
+x: Hainbuche (Birkengewächse) hat doppelt gesägte Blätter und Nüsse mit dreilappigem Flügel.
+e: Früh abzweigende Linie der Buchenartigen nach den Scheinbuchengewächsen.
+# Malvaceae|243|4225–4300|* K5 C5 A(oo) G_(5)
+v: Weltweit, mit Schwerpunkt in den Tropen und Subtropen.
+s: Wälder, Wiesen, Wegränder, Gärten.
+m: Kräuter, Sträucher und Bäume, oft mit Sternhaaren und Schleimzellen.
+b: Wechselständig, oft handförmig gelappt oder herzförmig, handnervig, mit Nebenblättern.
+g: Viele Staubblätter, bei Malven zu einer Säule um den Griffel verwachsen, bei Linden frei oder in Bündeln. Oft ein zusätzlicher Außenkelch.
+f: Kapseln, Spaltfrüchte (Malven), Nüsse (Linde mit Hochblatt als Flügel).
+i: Schleimstoffe, Flavonoide, in den Samen Cyclopropen-Fettsäuren.
+o: Linden sind bedeutende Bienenweiden.
+l: Baumwolle, Kakao, Lindenholz und Lindenblütentee.
+n: Baumwolle, Kakaobaum, Okra
+z: Stockrose, Hibiskus, Silber-Linde
+d: Winterlinde, Sommerlinde, Wilde Malve
+x: Storchschnabelgewächse haben ähnlich gelappte Blätter, aber 10 freie Staubblätter und eine geschnäbelte Frucht.
+e: Schließt heute die früheren Lindengewächse (Tiliaceae), Kakaobaumgewächse und Wollbaumgewächse ein.
+# Platanaceae|1|8–10|m: * K3–7 C3–7 A3–7 ; w: * K3–7 C3–7 G_5–9
+v: Nordamerika, Südosteuropa bis Vorderasien, eine Art in Südostasien.
+s: Flussufer und Auen; als Hybride häufiger Straßenbaum.
+m: Große Bäume mit in Platten abblätternder Borke.
+b: Wechselständig, handförmig gelappt. Der Blattstiel umhüllt die Knospe.
+g: Kleine eingeschlechtige Blüten in kugeligen Köpfen, Zahl der Blütenteile stark schwankend.
+f: Nüsschen mit Haarschopf in hängenden Kugeln.
+i: Gerbstoffe, Triterpene in der Borke.
+o: Windbestäubt; in Mitteleuropa nicht heimisch.
+l: Stadtbaum mit hoher Verträglichkeit gegen Trockenheit und Schnitt, Holz für Möbel.
+n: Ahornblättrige Platane
+z: Ahornblättrige Platane
+d: keine in Deutschland heimische Art
+x: Ahorne haben gegenständige Blätter und geflügelte Früchte.
+e: Trotz des Aussehens nicht mit Ahorn verwandt, sondern mit Silberbaumgewächsen und Lotosblumen.
+# Salicaceae|55|1010|m: * A2–oo ; w: * G_(2)
+v: Weiden und Pappeln vor allem in der gemäßigten und arktischen Nordhalbkugel, übrige Gattungen tropisch.
+s: Ufer, Auen, Moore, Rohböden, Gebirge.
+m: Sommergrüne, meist zweihäusige Bäume und Sträucher.
+b: Wechselständig, einfach, oft mit Nebenblättern; bei Weiden meist schmal, bei Pappeln breit und lang gestielt.
+g: Blüten ohne Blütenhülle in Kätzchen. Die Formel gilt für Weiden und Pappeln; Weiden meist mit 2 Staubblättern und Nektardrüsen.
+f: Kapseln mit vielen kleinen, wollig behaarten Samen.
+i: Salicin und andere Salicylate, Gerbstoffe.
+o: Weiden sind früh im Jahr eine Hauptnahrung für Wildbienen und Raupen, Ufer- und Pioniergehölze.
+l: Flechtruten, Papier- und Energieholz, Uferschutz. Weidenrinde war Vorbild für Acetylsalicylsäure.
+n: Korb-Weide, Pappel als Energieholz
+z: Hänge-Weide, Säulen-Pappel
+d: Silber-Weide, Sal-Weide, Zitterpappel
+x: Birkengewächse haben ebenfalls Kätzchen, tragen aber beide Geschlechter auf einer Pflanze und bilden Nüsse.
+e: Schließt heute große Teile der früheren Flacourtiaceae ein; verwandt mit Veilchen- und Passionsblumengewächsen.
+# Rosaceae|90–100|3000|* K5 C5 Aoo G_1–oo
+v: Fast weltweit, Schwerpunkt auf der Nordhalbkugel.
+s: Wälder, Hecken, Wiesen, Gebirge, Obstgärten.
+m: Bäume, Sträucher und Stauden, oft mit Stacheln oder Dornen.
+b: Meist wechselständig, einfach oder gefiedert, gesägt, fast immer mit Nebenblättern.
+g: Fünfzählige, radiäre Blüten mit Blütenbecher und vielen Staubblättern. Fruchtknoten bei Apfel und Verwandten unterständig.
+f: Sehr vielfältig: Steinfrüchte, Apfelfrüchte, Sammelnüsse, Sammelsteinfrüchte, Hagebutten, Balgfrüchte.
+i: Gerbstoffe, in Samen vieler Arten Amygdalin (setzt Blausäure frei), Fruchtsäuren, Vitamin C.
+o: Wichtige Nahrung für Insekten und Vögel, prägend für Hecken.
+l: Bedeutendste Obstfamilie der gemäßigten Zone.
+n: Apfel, Birne, Kirsche, Pflaume, Himbeere, Erdbeere
+z: Rosen, Japanische Blütenkirsche, Lorbeerkirsche
+d: Schlehdorn, Weißdorn, Hunds-Rose, Vogelbeere
+x: Hahnenfußgewächse haben ebenfalls viele Staubblätter, aber keine Nebenblätter und keinen Blütenbecher.
+e: Früh abzweigende Linie der Rosenartigen. Gattungszahl je nach Autor, hier Richtwert.
+# Juglandaceae|8|60|m: * P4 A3–oo ; w: * P4 G^(2)
+v: Nordhalbkugel in Amerika und Eurasien, bis in tropische Gebirge.
+s: Warme Laubwälder, Auen, Schluchten.
+m: Bäume mit harzig-aromatischem Duft.
+b: Meist wechselständig, gefiedert, ohne Nebenblätter.
+g: Einhäusig; männliche Blüten in hängenden Kätzchen, weibliche einzeln oder in Ähren.
+f: Steinfruchtartige Nüsse (Walnuss) oder Flügelnüsse.
+i: Juglon, Gerbstoffe; Samen reich an ungesättigten Fettsäuren.
+o: Windbestäubt, Früchte werden von Krähen und Eichhörnchen verbreitet. Juglon hemmt andere Pflanzen.
+l: Walnüsse, Pekannüsse und wertvolles Möbelholz.
+n: Echte Walnuss, Pekannuss, Schwarznuss
+z: Kaukasische Flügelnuss
+d: Echte Walnuss, eingebürgert
+x: Eschen haben gegenständige Fiederblätter, der Götterbaum riecht unangenehm und trägt Flügelfrüchte.
+e: Nah verwandt mit Gagelstrauch- und Birkengewächsen.
+# Fabaceae|730|fast 20000|v K(5) C5 A(9)+1 G_1
+v: Weltweit, eine der artenreichsten Pflanzenfamilien.
+s: Wiesen, Äcker, Magerrasen, Wälder, in den Tropen auch als Bäume.
+m: Kräuter, Kletterpflanzen, Sträucher und Bäume.
+b: Meist wechselständig, gefiedert oder dreizählig, mit Nebenblättern, oft mit Ranken.
+g: Schmetterlingsblüte aus Fahne, zwei Flügeln und Schiffchen; 10 Staubblätter, meist 9 verwachsen und 1 frei. Mimosen und Johannisbrotverwandte weichen ab.
+f: Hülse, bei einigen Arten Glieder- oder Nussfrucht.
+i: Eiweißreiche Samen, Lektine, Alkaloide, Isoflavone.
+o: Binden mit Knöllchenbakterien Luftstickstoff und verbessern Böden. Wichtige Hummel- und Bienenpflanzen.
+l: Eiweißlieferanten für Mensch und Tier, Futterbau, Gründüngung und Fruchtfolge.
+n: Erbse, Ackerbohne, Sojabohne, Linse, Luzerne
+z: Blauregen, Goldregen, Lupine
+d: Wiesenklee, Hornklee, Vogel-Wicke
+x: Erdrauchverwandte und Kreuzblumen haben ebenfalls zygomorphe Blüten, aber keine Hülsen.
+e: Seit 2017 sechs Unterfamilien; Schmetterlingsblütler (Faboideae) sind die größte. Verwandt mit Kreuzblumengewächsen.
+# Magnoliaceae|2|227|* P3+3+3 Aoo G_oo
+v: Ostasien und Amerika, überwiegend gemäßigte bis tropische Zonen Südostasiens.
+s: Feuchte Laubwälder; in Mitteleuropa Parks und Gärten.
+m: Bäume und Sträucher mit Ölzellen.
+b: Wechselständig, einfach, groß. Nebenblätter umhüllen die Knospe und hinterlassen eine Ringnarbe.
+g: Große Einzelblüten, viele Staub- und Fruchtblätter spiralig an einer verlängerten Blütenachse.
+f: Zapfenartige Sammelbalgfrüchte (Magnolie) oder Flügelnüsschen (Tulpenbaum).
+i: Ätherische Öle, Alkaloide, Lignane.
+o: Magnolien werden vor allem von Käfern bestäubt.
+l: Tulpenbaumholz, Zierbäume, Gewürz- und Arzneirinden in Ostasien.
+n: Amerikanischer Tulpenbaum
+z: Tulpen-Magnolie, Stern-Magnolie
+d: keine in Deutschland heimische Art
+x: Seerosengewächse haben ebenfalls viele spiralige Blütenteile, sind aber Wasserpflanzen.
+e: Gehört zu den Magnoliiden, nicht zu den Eudikotyledonen.
+# Ulmaceae|7|35|* P(4–8) A4–8 G_(2)
+v: Hauptsächlich gemäßigte Nordhalbkugel.
+s: Auen, Schluchtwälder, Hangwälder.
+m: Meist sommergrüne Bäume.
+b: Wechselständig, zweizeilig, gesägt, am Grund deutlich unsymmetrisch.
+g: Unscheinbare Blüten in Büscheln, meist vor dem Laubaustrieb.
+f: Rundum geflügelte Nüsse (Ulme) oder nussartige Früchte (Zelkove).
+i: Schleimstoffe, Gerbstoffe.
+o: Windbestäubt. Alle heimischen Ulmen leiden unter dem Ulmensterben, einer Pilzkrankheit.
+l: Möbelholz (Rüster), Stadtbäume.
+n: Bergulme, Feldulme
+z: Zelkove
+d: Bergulme, Feldulme, Flatterulme
+x: Hainbuche und Hasel haben am Grund annähernd symmetrische Blätter.
+e: Schwester der Linie aus Hanf-, Maulbeer- und Brennnesselgewächsen.
+# Bignoniaceae|80|860|v K(5) [C(5) A4] G_(2)
+v: Tropen und Subtropen, besonders artenreich in Süd- und Mittelamerika.
+s: Tropische Wälder und Savannen; in Mitteleuropa Parks.
+m: Bäume, Sträucher und viele Lianen.
+b: Meist gegenständig oder wirtelig, oft zusammengesetzt; beim Trompetenbaum einfach und herzförmig.
+g: Große trompetenförmige Blüten, meist 4 Staubblätter; beim Trompetenbaum nur 2 fruchtbar.
+f: Lange Kapseln mit flachen, geflügelten Samen.
+i: Iridoide, Naphthochinone wie Lapachol.
+o: Bestäubung durch Bienen, Kolibris oder Fledermäuse.
+l: Tropische Edelhölzer, Ziergehölze.
+n: Lapacho-Bäume
+z: Gewöhnlicher Trompetenbaum, Klettertrompete, Jacaranda
+d: keine in Deutschland heimische Art
+x: Der Blauglockenbaum hat ähnliche Blätter, aber eiförmige Kapseln.
+e: Eine der Linien innerhalb der Lippenblütlerartigen, ihre genaue Schwestergruppe ist unsicher. Arten- und Gattungszahl gerundeter Richtwert.
+# Ginkgoaceae|1|1|-
+v: Ursprünglich China, heute weltweit in gemäßigten Zonen gepflanzt.
+s: Bergwälder Chinas; in Städten Straßen- und Parkbaum.
+m: Sommergrüner, zweihäusiger Baum mit Lang- und Kurztrieben.
+b: An Langtrieben wechselständig, an Kurztrieben gebüschelt; fächerförmig mit gabeligen Nerven, oft zweilappig.
+g: Keine Blüten im Sinn der Bedecktsamer. Pollen in kätzchenartigen Ständen, Samenanlagen meist zu zweit auf Stielen. Befruchtung durch bewegliche Spermien.
+f: Keine Frucht, sondern Samen mit fleischiger, nach Buttersäure riechender Hülle.
+i: Flavonoide, Ginkgolide, Bilobalid.
+o: Einzige überlebende Art einer im Erdmittelalter verbreiteten Gruppe.
+l: Robuster Stadtbaum, Blattextrakte als Arzneimittel, Samen in Ostasien als Speise.
+n: Ginkgo
+z: Ginkgo
+d: keine in Deutschland heimische Art
+x: Durch das Fächerblatt unverwechselbar. Kein Laubbaum im botanischen Sinn.
+e: Eigene Klasse der Nacktsamer, vermutlich Schwester der Palmfarne.
+# Simaroubaceae|21–22|95–100|* K5 C5 A5+5 G_5
+v: Überwiegend Tropen und Subtropen.
+s: Wälder; der Götterbaum in Städten, an Bahnlinien und auf Brachen.
+m: Bäume und Sträucher mit bitterer Rinde.
+b: Wechselständig, meist gefiedert.
+g: Kleine, oft eingeschlechtige Blüten in Rispen; Fruchtblätter nur locker verbunden.
+f: Flügelfrüchte (Götterbaum) oder Steinfrüchte.
+i: Quassinoide (sehr bitter), Alkaloide.
+o: Der Götterbaum steht auf der EU-Liste invasiver Arten.
+l: Bitterstoffe aus Quassia als Pflanzenschutz- und Arzneimittel.
+n: Bitterholz (Quassia)
+z: Götterbaum, Anpflanzung heute verboten
+d: Götterbaum, eingebürgert
+x: Esche hat gegenständige, Walnuss aromatisch duftende Fiederblätter.
+e: Nah verwandt mit Rautengewächsen und Mahagonigewächsen.
+# Pinaceae|11|220–250|-
+v: Fast ganz auf der Nordhalbkugel, von der Taiga bis in subtropische Gebirge.
+s: Nadelwälder, Gebirge, Sandböden, Moore; große Forstflächen.
+m: Meist immergrüne, einhäusige Bäume mit Harzkanälen.
+b: Nadeln spiralig, einzeln (Fichte, Tanne) oder zu 2 bis 5 (Kiefer), an Kurztrieben gebüschelt (Lärche).
+g: Keine Blüten im Sinn der Bedecktsamer. Pollenzapfen und Samenzapfen auf derselben Pflanze; Samenschuppe und Deckschuppe deutlich getrennt.
+f: Keine Frucht, sondern verholzte Zapfen mit je 2 meist geflügelten Samen pro Schuppe.
+i: Harze, Terpene, ätherische Öle.
+o: Bilden große Waldgebiete, windbestäubt, Partner von Mykorrhizapilzen.
+l: Wichtigste Bauholz- und Papierholzlieferanten, Harz, Weihnachtsbäume.
+n: Gemeine Fichte, Waldkiefer, Douglasie, Lärche
+z: Blau-Fichte, Bergkiefer, Nordmann-Tanne
+d: Weiß-Tanne, Waldkiefer, Zirbelkiefer
+x: Eibe hat keine Zapfen und keine Harzgänge. Zypressengewächse haben gegenständige oder wirtelige Schuppen oder Nadeln.
+e: Schwester aller übrigen Nadelhölzer. Artenzahl gerundeter Richtwert.
+# Taxaceae|5|17–20|-
+v: Hauptsächlich Nordhalbkugel, südlich bis Mexiko und zu den Philippinen, eine Art in Neukaledonien.
+s: Schattige Laub- und Mischwälder, Steilhänge.
+m: Immergrüne, meist zweihäusige Bäume und Sträucher.
+b: Flache Nadeln, spiralig angeordnet, wirken zweizeilig.
+g: Keine Blüten im Sinn der Bedecktsamer. Samenanlagen stehen einzeln, nicht in Zapfen.
+f: Keine Frucht, sondern ein Same, der von einem fleischigen Samenmantel (Arillus) umgeben ist.
+i: Taxane und Taxin-Alkaloide, sehr giftig.
+o: Vögel fressen den Samenmantel und verbreiten die Samen.
+l: Hecken, zähes Holz, Taxane als Krebsmedikamente. Giftig für Pferde und Rinder.
+n: Europäische Eibe (Arzneistoff)
+z: Europäische Eibe
+d: Europäische Eibe
+x: Tannen haben zwei weiße Streifen unter den Nadeln und Zapfen.
+e: Nah verwandt mit den Zypressengewächsen; Kopfeiben werden hier meist einbezogen. Zahlen ohne Kopfeiben.
+# Cupressaceae|29|142|-
+v: Auf allen Kontinenten außer Antarktika.
+s: Heiden, Trockenhänge, Küsten- und Gebirgswälder; Gärten.
+m: Immergrüne, seltener sommergrüne Bäume und Sträucher.
+b: Schuppen oder Nadeln, meist gegenständig oder in Dreierwirteln, bei Mammutbäumen auch wechselständig.
+g: Keine Blüten im Sinn der Bedecktsamer. Kleine Zapfen, Samenschuppe und Deckschuppe verwachsen.
+f: Keine Frucht, sondern verholzte Zapfen oder fleischige Beerenzapfen (Wacholder).
+i: Ätherische Öle, Thujon beim Lebensbaum.
+o: Wacholder ernährt Vögel und prägt Heiden. Umfasst die höchsten Bäume der Erde.
+l: Heckenpflanzen, dauerhaftes Holz, Wacholder als Gewürz.
+n: Gemeiner Wacholder
+z: Lebensbaum, Scheinzypresse, Urweltmammutbaum
+d: Gemeiner Wacholder
+x: Lebensbaum und Scheinzypresse ähneln sich; Zapfen länglich beziehungsweise kugelig.
+e: Schließt heute die früheren Sumpfzypressengewächse (Taxodiaceae) ein.
+# Cornaceae|2|85|* K4 C4 A4 G^(2)
+v: Gemäßigte Nordhalbkugel, Tropen Afrikas und Asiens.
+s: Hecken, Waldränder, lichte Wälder.
+m: Meist Sträucher und kleine Bäume.
+b: Meist gegenständig, einfach, ganzrandig, mit bogig zur Spitze laufenden Nerven.
+g: Kleine vierzählige Blüten in Dolden oder Schirmrispen, teils mit auffälligen Hochblättern.
+f: Steinfrüchte.
+i: Iridoide, Gerbstoffe, in Früchten Vitamin C und Anthocyane.
+o: Kornelkirsche blüht sehr früh und versorgt Wildbienen. Früchte für Vögel.
+l: Marmelade und Saft aus Kornelkirschen, Hecken, Böschungen.
+n: Kornelkirsche
+z: Blumen-Hartriegel, Tatarischer Hartriegel
+d: Blutroter Hartriegel, Kornelkirsche
+x: Kreuzdorn hat ähnliche bogige Nerven, aber gesägte Blätter und oft Dornen.
+e: Namensgebend für die Hartriegelartigen, einer frühen Linie der Asteriden; verwandt mit Hortensiengewächsen.
+# Ericaceae|126|4000|* K(5) C(5) A5+5 G_(5)
+v: Fast weltweit außer Antarktis, im tropischen Tiefland selten.
+s: Saure, nährstoffarme Böden: Heiden, Moore, Nadelwälder, Gebirge.
+m: Meist immergrüne Zwergsträucher und Sträucher.
+b: Meist wechselständig, einfach, ledrig, oft nadelförmig oder eingerollt.
+g: Oft glocken- oder krugförmige Krone mit 4 oder 5 Zipfeln; Staubbeutel öffnen sich meist mit Poren. Fruchtknoten bei Heidelbeeren unterständig.
+f: Kapseln oder Beeren.
+i: Gerbstoffe, Arbutin, bei Rhododendren giftige Grayanotoxine, in Beeren Anthocyane.
+o: Leben mit besonderen Wurzelpilzen (ericoide Mykorrhiza) auf kargen Böden; prägen Heiden und Moore.
+l: Beerenobst, Heidehonig, Moorbeetpflanzen.
+n: Heidelbeere, Preiselbeere, Kulturheidelbeere, Cranberry
+z: Rhododendron, Schneeheide, Azalee
+d: Besenheide, Glocken-Heide, Rauschbeere
+x: Krähenbeere gehört inzwischen selbst zur Familie. Heideähnliche Nadelblätter hat auch der Wacholder, er bildet Beerenzapfen.
+e: Verwandt mit den amerikanischen Schlauchpflanzen, Strahlengriffel- und Scheinellergewächsen.
+# Adoxaceae|4|220|* K(5) [C(5) A5] G^(3)
+v: Vor allem gemäßigte Nordhalbkugel, auch Gebirge der Tropen.
+s: Hecken, Waldränder, nährstoffreiche Gebüsche.
+m: Meist Sträucher und kleine Bäume, selten Kräuter.
+b: Gegenständig, einfach (Schneeball) oder gefiedert (Holunder).
+g: Kleine, weiße Blüten in Schirmrispen; beim Gewöhnlichen Schneeball außen große, sterile Randblüten. Griffel sehr kurz.
+f: Steinfrüchte, beim Holunder mit mehreren Kernen.
+i: Cyanogene Glykoside (Sambunigrin), Anthocyane, Flavonoide, ätherisches Öl.
+o: Wichtige Vogelnährgehölze, Nahrung für viele Insekten.
+l: Holundersaft, Blütensirup und Farbstoff. Rohe Beeren sind unverträglich.
+n: Schwarzer Holunder
+z: Duft-Schneeball, Gefüllter Schneeball
+d: Schwarzer Holunder, Trauben-Holunder, Wolliger Schneeball
+x: Doldenblütler haben ebenfalls schirmförmige weiße Blütenstände, sind aber krautig mit wechselständigen Blättern.
+e: Früher zu den Geißblattgewächsen gestellt. Viele Datenbanken führen die Familie heute als Viburnaceae.
+# Aquifoliaceae|1|400–600|* K(4) C(4) A4 G_(4)
+v: Fast weltweit, Schwerpunkt in den Tropen und Subtropen Amerikas und Asiens.
+s: Wintermilde Laubwälder, Gebüsche.
+m: Meist immergrüne, zweihäusige Sträucher und Bäume.
+b: Meist wechselständig, einfach, oft ledrig, teils stachelig gezähnt.
+g: Kleine weiße, eingeschlechtige Blüten in den Blattachseln; das jeweils andere Geschlecht verkümmert.
+f: Beerenartige Steinfrüchte mit meist 4 Kernen.
+i: Saponine, Triterpene, bei einigen Arten Koffein und Theobromin.
+o: Winternahrung für Vögel, Nektar für Bienen.
+l: Mate-Tee, Ziergehölz, Weihnachtsschmuck.
+n: Mate-Strauch
+z: Stechpalmen-Sorten
+d: Europäische Stechpalme
+x: Mahonie hat gefiederte Blätter mit stacheligen Blättchen und gelbe Blüten.
+e: Namensgebend für die früheste Linie der Campanuliden. Artenzahl gerundeter Richtwert.
+# Buxaceae|4–5|70–100|m: * P4 A4 ; w: * P4–6 G_(3)
+v: Zerstreut in Eurasien, Afrika, Mittelamerika und der Karibik.
+s: Warme, trockene Hänge auf Kalk; Gärten.
+m: Meist immergrüne Sträucher.
+b: Beim Buchsbaum gegenständig, klein, ledrig, ganzrandig, ohne Nebenblätter.
+g: Kleine eingeschlechtige Blüten ohne Kronblätter in dichten Knäueln.
+f: Kapsel mit drei hornartigen Griffelresten oder steinfruchtartig.
+i: Steroidalkaloide (Cyclobuxin), giftig.
+o: Frühe Bienenpflanze. Der eingeschleppte Buchsbaumzünsler bedroht wilde Bestände.
+l: Einfassungen und Formschnitt, sehr hartes Drechselholz.
+n: Gewöhnlicher Buchsbaum (Holz)
+z: Gewöhnlicher Buchsbaum, Dickmännchen
+d: Gewöhnlicher Buchsbaum, selten im Südwesten
+x: Liguster hat größere, weichere Blätter, Preiselbeere wechselständige.
+e: Bildet eine eigene Ordnung und steht als Schwestergruppe neben den Kerneudikotyledonen.
+# Celastraceae|100|1210|* K4–5 C4–5 A4–5 G_(2–5)
+v: Vor allem Tropen und Subtropen, wenige Arten in gemäßigten Zonen.
+s: Hecken, Waldränder; Herzblatt in Mooren und Feuchtwiesen.
+m: Bäume, Sträucher und Lianen, selten Kräuter.
+b: Gegenständig oder wechselständig, einfach, oft gezähnt.
+g: Kleine grünliche Blüten mit breitem, nektarbildendem Ring.
+f: Kapseln, oft mit bunten Samen im orangefarbenen Samenmantel.
+i: Alkaloide, herzwirksame Glykoside, Guttapercha; alle Teile des Spindelstrauchs giftig.
+o: Früchte werden von Vögeln verbreitet, z. B. vom Rotkehlchen.
+l: Khat als Genussmittel, früher Spindelholz.
+n: Khatstrauch
+z: Kriechspindel, Flügel-Spindelstrauch
+d: Gewöhnlicher Spindelstrauch, Sumpf-Herzblatt
+x: Kreuzdorn hat schwarze Steinfrüchte statt rosa Kapseln.
+e: Namensgebend für die Spindelbaumartigen; das Sumpf-Herzblatt gehört heute dazu.
+# Grossulariaceae|1|140–160|* K5 C5 A5 G^(2)
+v: Gemäßigte Nordhalbkugel und Anden.
+s: Auenwälder, Gebüsche, Gebirge, Gärten.
+m: Sommergrüne Sträucher, teils bestachelt.
+b: Wechselständig, handförmig gelappt.
+g: Blüten in Trauben oder einzeln, Kelch oft auffälliger als die Kronblätter.
+f: Beeren mit vertrocknetem Blütenrest.
+i: Vitamin C, Anthocyane, Fruchtsäuren, ätherische Öle in Schwarzer Johannisbeere.
+o: Frühe Nektarquelle; Zwischenwirt des Weymouthskiefern-Blasenrosts.
+l: Beerenobst für Frischverzehr, Saft und Marmelade.
+n: Rote Johannisbeere, Schwarze Johannisbeere, Stachelbeere
+z: Blut-Johannisbeere, Gold-Johannisbeere
+d: Alpen-Johannisbeere, Stachelbeere
+x: Himbeere und Brombeere haben zusammengesetzte Blätter und Sammelsteinfrüchte.
+e: Einzige Gattung ist Ribes; nah verwandt mit den Steinbrechgewächsen. Artenzahl gerundeter Richtwert.
+# Scrophulariaceae|52–65|1700|v K(5) [C(5) A4] G_(2)
+v: Weltweit, besonders vielfältig im südlichen Afrika.
+s: Trockene Ruderalflächen, Ufer, Gebüsche.
+m: Meist Kräuter, auch Sträucher.
+b: Gegenständig oder wechselständig, einfach, oft behaart.
+g: Krone zweilippig bis fast radiär; 4 Staubblätter, bei Königskerzen 5.
+f: Kapseln mit vielen kleinen Samen.
+i: Iridoide, Saponine, Schleimstoffe.
+o: Königskerzen und Schmetterlingsflieder sind stark besuchte Insektenpflanzen; Letzterer breitet sich auf Brachen aus.
+l: Königskerzenblüten für Hustentee, Zierpflanzen.
+n: Königskerze (Heilpflanze)
+z: Schmetterlingsflieder, Elfenspiegel
+d: Kleinblütige Königskerze, Knotige Braunwurz
+x: Fingerhut, Löwenmaul und Ehrenpreis gehören heute zu den Wegerichgewächsen.
+e: Der alte Umfang war nicht natürlich und wurde auf mehrere Familien verteilt.
+# Berberidaceae|13–19|700|* K3+3 C3+3 A3+3 G_1
+v: Gemäßigte Nordhalbkugel, Anden.
+s: Waldränder, trockene Gebüsche, Wälder.
+m: Sträucher mit Dornen und Stauden; Holz oft gelb.
+b: Meist wechselständig, einfach oder gefiedert, oft stachelig gezähnt.
+g: Dreizählige Blüten in mehreren Kreisen, Staubbeutel öffnen sich meist mit Klappen. Staubblätter der Berberitze klappen bei Berührung nach innen.
+f: Beeren, seltener Kapseln.
+i: Isochinolinalkaloide wie Berberin.
+o: Berberitze ist Zwischenwirt des Getreide-Schwarzrosts, zugleich Vogelnährgehölz.
+l: Beeren als Gewürz; in Getreidegebieten früher wegen Schwarzrost gerodet.
+n: Berberitze
+z: Mahonie, Elfenblume, Thunbergs Berberitze
+d: Berberitze
+x: Stechpalme hat ähnlich stachelige, aber ungeteilte Blätter und weiße Blüten.
+e: Nah verwandt mit den Hahnenfußgewächsen. Mahonien werden meist zu Berberis gestellt.
+# Rhamnaceae|52|925–1000|* K5 C5 A5! G_(3)
+v: Weltweit, vor allem Subtropen und Tropen.
+s: Hecken, trockene Gebüsche; Faulbaum in Mooren und feuchten Wäldern.
+m: Sträucher und Bäume, oft mit Dornen.
+b: Wechselständig oder gegenständig, einfach, Seitennerven meist deutlich bogig.
+g: Kleine grünliche Blüten, Staubblätter stehen vor den Kronblättern. Kreuzdorn vierzählig, Faulbaum fünfzählig.
+f: Steinfrüchte mit mehreren Kernen.
+i: Anthrachinone (abführend), Flavonoide.
+o: Hauptnahrung der Raupen des Zitronenfalters.
+l: Faulbaumrinde als Arzneimittel, früher Farbstoffe und Holzkohle.
+n: Faulbaum, Jujube
+z: Säckelblume
+d: Echter Kreuzdorn, Faulbaum
+x: Hartriegel hat ganzrandige Blätter und weiße Blütenstände.
+e: Gehört zu den Rosenartigen; nah verwandt mit den Ölweidengewächsen.
+# Thymelaeaceae|50–60|500–800|* K(4) A4+4 G_1
+v: Fast weltweit, viele Arten in Südafrika und Australien.
+s: Laubwälder auf Kalk, Heiden, Gebirge.
+m: Meist kleine Sträucher mit zäher Rinde.
+b: Meist wechselständig, einfach, ganzrandig, ohne Nebenblätter.
+g: Duftende Blüten; die kronblattartige Röhre ist der gefärbte Blütenbecher mit Kelch, Kronblätter fehlen oder sind klein.
+f: Steinfrüchte, Nüsse oder Kapseln.
+i: Diterpenester (Daphnetoxin, Mezerein), stark giftig.
+o: Seidelbast blüht sehr früh und wird von Faltern und Bienen besucht.
+l: Bastfasern für Papier in Asien, Adlerholz.
+n: Papierbusch, Adlerholzbaum
+z: Rosmarin-Seidelbast
+d: Echter Seidelbast
+x: Flieder hat ebenfalls vierzipflige, duftende Blüten, aber gegenständige Blätter und nur 2 Staubblätter.
+e: Gehört zu den Malvenartigen.
+# Hydrangeaceae|17|220–240|* K4–5 C4–5 Aoo G^(2–5)
+v: Gemäßigte bis subtropische Nordhalbkugel, vor allem Ostasien und Nordamerika.
+s: Bergwälder, Flussufer, Gärten.
+m: Sträucher, Kletterpflanzen und einige Stauden.
+b: Meist gegenständig, einfach, gezähnt, ohne Nebenblätter.
+g: Hortensien haben oft vergrößerte sterile Randblüten mit gefärbten Kelchblättern. Pfeifenstrauch mit 4 weißen Kronblättern. Zahl der Staubblätter von 8 bis viele.
+f: Kapseln mit vielen kleinen Samen.
+i: Cumarine, Iridoide, teils cyanogene Verbindungen.
+o: In Mitteleuropa nur als Gartenpflanzen bedeutsam; gefüllte Sorten bieten Insekten wenig.
+l: Zierpflanzenbau.
+n: keine bedeutende Nutzpflanze
+z: Garten-Hortensie, Europäischer Pfeifenstrauch, Deutzie
+d: keine in Deutschland heimische Art
+x: Schneeball (Moschuskrautgewächse) hat ebenfalls sterile Randblüten, aber Steinfrüchte.
+e: Verwandt mit den Hartriegelgewächsen, nicht mit den Steinbrechgewächsen, zu denen sie früher gestellt wurden.
+# Caprifoliaceae|40|900|v K(5) [C(5) A4–5] G^(3)
+v: Hauptsächlich gemäßigte Nordhalbkugel.
+s: Hecken, Wälder, Wiesen, Ufer, Magerrasen.
+m: Sträucher, Lianen und Stauden.
+b: Gegenständig, einfach bis fiederteilig, meist ohne Nebenblätter.
+g: Krone verwachsen, oft zweilippig oder röhrig mit Nektarsporn; Baldrian mit 3, Karden mit 4 Staubblättern.
+f: Beeren, Steinfrüchte oder Nüsschen mit Federkrone (Baldrian).
+i: Iridoide, beim Baldrian Valerensäuren und Valepotriate.
+o: Geißblatt lockt Nachtfalter an, Karden ernähren Hummeln und Stieglitze.
+l: Baldrian als Arzneipflanze, Feldsalat als Wintergemüse.
+n: Feldsalat, Echter Baldrian
+z: Schneebeere, Weigelie, Skabiose
+d: Rote Heckenkirsche, Wald-Geißblatt, Wilde Karde
+x: Holunder und Schneeball gehören heute zu den Moschuskrautgewächsen. Karden wirken wie Korbblütler, haben aber freie Staubbeutel.
+e: Umfasst nach APG IV auch die früheren Baldrian- und Kardengewächse. Artenzahl gerundeter Richtwert.
+# Elaeagnaceae|3|50–100|* K(4) A4 G_1
+v: Gemäßigte bis subtropische Nordhalbkugel.
+s: Küstendünen, Flussschotter, trockene Hänge.
+m: Sträucher und kleine Bäume, oft dornig.
+b: Meist wechselständig, einfach, ganzrandig, mit silbrigen oder braunen Schuppenhaaren.
+g: Kleine Blüten ohne Kronblätter; beim Sanddorn eingeschlechtig, zweihäusig und zweizählig.
+f: Nuss, umhüllt vom fleischigen Blütenbecher, wirkt wie eine Beere oder Steinfrucht.
+i: Sehr viel Vitamin C, Carotinoide und Fruchtfleischöl beim Sanddorn.
+o: Binden mit Frankia-Bakterien Stickstoff, befestigen Dünen und Rohböden.
+l: Sanddornsaft und Sanddornöl.
+n: Sanddorn
+z: Schmalblättrige Ölweide
+d: Sanddorn
+x: Weiden haben ähnlich schmale Blätter, aber keine Schuppenhaare und keine Dornen.
+e: Nah verwandt mit den Kreuzdorngewächsen.
+# Hamamelidaceae|27–28|80–120|* K4 C4 A4 G_(2)
+v: Vor allem Ostasien, auch Nordamerika, Afrika und Australien.
+s: Feuchte Laubwälder; in Mitteleuropa Gärten.
+m: Sträucher und Bäume, oft mit Sternhaaren.
+b: Meist wechselständig, einfach, gezähnt, mit Nebenblättern.
+g: Fruchtknoten oft halbunterständig. Zaubernuss mit 4 schmalen, bandförmigen Kronblättern; bei anderen Gattungen ohne Krone.
+f: Holzige Kapseln, die die Samen ausschleudern.
+i: Gerbstoffe (Hamamelitannin), Flavonoide.
+o: Blüht im Herbst oder Winter, bestäubt durch Fliegen und späte Insekten.
+l: Hamamelis in Hautpflegemitteln.
+n: Virginische Zaubernuss
+z: Chinesische Zaubernuss, Scheinhasel, Parrotie
+d: keine in Deutschland heimische Art
+x: Hasel hat sehr ähnliche Blätter, aber Kätzchen und Nüsse.
+e: Gehört zu den Steinbrechartigen; der Amberbaum bildet heute eine eigene Familie.
+# Araliaceae|43–55|1450|* K5 C5 A5 G^(2–5)
+v: Weltweit, überwiegend tropisch.
+s: Wälder, Mauern, Felsen.
+m: Meist Sträucher, Bäume und Kletterpflanzen.
+b: Meist wechselständig, einfach gelappt, gefingert oder gefiedert.
+g: Kleine grünliche Blüten in Dolden.
+f: Beeren oder Steinfrüchte.
+i: Triterpensaponine (Hederasaponine, Ginsenoside), Polyacetylene.
+o: Efeu blüht erst im Herbst und ist späte Nektarquelle; seine Beeren reifen im Winter und Frühjahr.
+l: Efeuextrakt gegen Husten, Ginseng.
+n: Ginseng, Efeu (Arzneipflanze)
+z: Efeu, Zimmeraralie, Strahlenaralie
+d: Efeu
+x: Doldenblütler haben ebenfalls Dolden, aber trockene Spaltfrüchte. Wilder Wein hat Ranken statt Haftwurzeln.
+e: Schwesternah zu den Doldenblütlern; beide gehören zu den Doldenblütlerartigen.
+# Ranunculaceae|56–62|2525|* K5 C5 Aoo G_oo
+v: Weltweit, vor allem gemäßigte Nordhalbkugel.
+s: Wiesen, Laubwälder, Ufer, Gebirge.
+m: Meist Stauden und einjährige Kräuter, selten Lianen (Waldrebe).
+b: Meist wechselständig, geteilt oder gelappt, ohne Nebenblätter; Waldreben gegenständig.
+g: Viele freie Staub- und Fruchtblätter, oft Nektarblätter. Blütenhülle sehr variabel, bei Eisenhut und Rittersporn zygomorph.
+f: Sammelnussfrüchte oder Balgfrüchte, selten Beeren.
+i: Protoanemonin, Diterpenalkaloide wie Aconitin, herzwirksame Glykoside. Viele Arten giftig.
+o: Frühblüher der Laubwälder, wichtige Pollenquelle.
+l: Frisch auf der Weide giftig, im Heu weitgehend unschädlich. Viele Gartenstauden.
+n: Echter Schwarzkümmel
+z: Garten-Rittersporn, Christrose, Akelei
+d: Scharfer Hahnenfuß, Buschwindröschen, Sumpfdotterblume
+x: Fingerkräuter (Rosengewächse) haben Nebenblätter und einen Außenkelch.
+e: Namensgebend für die früheste Ordnung der Eudikotyledonen.
+# Convolvulaceae|55–60|1600–1700|* K5 [C(5) A5] G_(2)
+v: Weltweit, vor allem Tropen.
+s: Äcker, Hecken, Ufer, Zäune.
+m: Meist windende Kräuter, oft mit Milchsaft; auch Schmarotzer (Seide).
+b: Wechselständig, einfach, oft herz- oder pfeilförmig, ohne Nebenblätter.
+g: Trichterförmige, in der Knospe gedrehte Krone.
+f: Kapseln.
+i: Harzglykoside, Alkaloide, teils halluzinogen.
+o: Blüten für Bienen, Schwebfliegen und Windenschwärmer.
+l: Süßkartoffel als Grundnahrungsmittel. Acker-Winde ist ein schwer bekämpfbares Unkraut.
+n: Süßkartoffel, Wasserspinat
+z: Prunkwinde
+d: Acker-Winde, Echte Zaunwinde
+x: Der Winden-Knöterich windet ebenfalls, hat aber eine Blattscheide und winzige Blüten.
+e: Schwestergruppe der Nachtschattengewächse.
+# Vitaceae|14–16|850–960|* K5 C5 A5! G_(2)
+v: Hauptsächlich Tropen und Subtropen, einige Gattungen in gemäßigten Zonen.
+s: Auenwälder, Weinberge, Fassaden.
+m: Meist Lianen mit Ranken, die den Blättern gegenüberstehen.
+b: Wechselständig, zweizeilig, handförmig gelappt oder gefingert.
+g: Kleine grünliche, vier- oder fünfzählige Blüten; Staubblätter stehen vor den Kronblättern. Bei der Weinrebe fällt die Krone als Haube ab.
+f: Beeren.
+i: Resveratrol, Gerbstoffe, Fruchtsäuren, Anthocyane; Oxalate.
+o: Wilder Wein ernährt Bienen und Vögel.
+l: Weinbau, Tafeltrauben, Rosinen, Traubenkernöl.
+n: Weinrebe
+z: Wilder Wein, Dreispitzige Jungfernrebe
+d: Weinrebe, Wildform sehr selten am Oberrhein
+x: Efeu klettert mit Haftwurzeln. Hopfen windet und hat gegenständige Blätter.
+e: Schwester aller übrigen Rosiden.
+# Cannabaceae|11|170|m: * P5 A5 ; w: * P(5) G_(2)
+v: Fast weltweit.
+s: Auenwälder, Hecken, Äcker.
+m: Kräuter, Kletterpflanzen und Bäume (Zürgelbaum).
+b: Gegenständig oder wechselständig, einfach, gelappt oder gefingert, mit Nebenblättern.
+g: Unscheinbare, meist zweihäusige Blüten; weibliche bei Hopfen in Zapfen.
+f: Nüsse, beim Zürgelbaum Steinfrüchte.
+i: Hopfenbitterstoffe (Humulon, Lupulon), Cannabinoide, ätherisches Öl.
+o: Windbestäubt; Futterpflanzen für Tagfalterraupen.
+l: Hopfen für Bier, Hanf für Fasern, Öl und Arznei.
+n: Echter Hopfen, Hanf
+z: Zürgelbaum
+d: Echter Hopfen
+x: Brennnesselgewächse haben Brennhaare oder glasig-klebrige Haare. Weinrebe klettert mit Ranken.
+e: Nah verwandt mit Maulbeer- und Brennnesselgewächsen.
+# Solanaceae|90–100|2700|* K(5) [C(5) A5] G_(2)
+v: Weltweit, größte Vielfalt in Südamerika.
+s: Äcker, Schuttplätze, Auengebüsche, Gärten.
+m: Kräuter und Sträucher, selten Bäume.
+b: Wechselständig, einfach bis gefiedert, ohne Nebenblätter.
+g: Radiäre, teller- bis trichterförmige Krone; Staubbeutel oft kegelförmig zusammenneigend. Fruchtknoten schräg gestellt.
+f: Beeren oder Kapseln.
+i: Alkaloide: Solanin, Atropin, Scopolamin, Nikotin; Capsaicin in Chili.
+o: Bestäubung oft durch Hummeln (Vibrationsbestäubung), Beeren für Vögel.
+l: Eine der wichtigsten Nahrungsfamilien: Knollen- und Fruchtgemüse. Viele Arten stark giftig.
+n: Kartoffel, Tomate, Paprika, Aubergine, Tabak
+z: Petunie, Engelstrompete, Lampionblume
+d: Bittersüßer Nachtschatten, Schwarzer Nachtschatten, Gemeiner Stechapfel
+x: Raublattgewächse haben raue Haare und vierteilige Klausenfrüchte.
+e: Schwestergruppe der Windengewächse.
+# Cucurbitaceae|130|800|m: * K(5) C(5) A5 ; w: * K(5) C(5) G^(3)
+v: Tropen und Subtropen, wenige Arten in gemäßigten Zonen.
+s: Gärten, Äcker, Hecken, Auen.
+m: Meist kletternde oder kriechende Kräuter mit Ranken.
+b: Wechselständig, einfach, meist handförmig gelappt, rau behaart.
+g: Eingeschlechtige, gelbe oder weiße Blüten; Staubblätter oft paarweise verwachsen.
+f: Beeren oder Panzerbeeren (Kürbis, Gurke).
+i: Cucurbitacine (Bitterstoffe, giftig), fettes Öl in den Samen.
+o: Rotfrüchtige Zaunrübe ist Futterpflanze einer spezialisierten Sandbiene.
+l: Fruchtgemüse und Ölkürbis.
+n: Kürbis, Gurke, Zucchini, Melone
+z: Zierkürbis, Flaschenkürbis
+d: Rotfrüchtige Zaunrübe
+x: Weinrebe hat holzige Triebe und winzige Blüten.
+e: Namensgebend für die Kürbisartigen; verwandt mit den Begonien.
